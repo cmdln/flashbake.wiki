@@ -2,6 +2,12 @@ git by default has its own way of indicating what files to track for versioning.
 
 The control file must be right in the project directory and be named ".flashbake". If it is not found, flashbake will complain clearly about its absence. flashbake will also complain if the project directory is not a git repository.
 
+As of version 0.23, you can also create a ~/.flashbake/config file that can specify plugins, options and hot files.  This file, if present, will get read first, then the project specific version. There are a few gotchas, however, to this central file. If you name a plugin both in the central file and the project file, it will get run twice. Plugin options will use the project file value if they are duplicated (I think). You can put hot files into the central file but they will be evaluated against the project directory so probably won’t be very useful if you have more than one project. You still must have a project specific .flashbake file, anyway.
+
+As of version 0.23, you can use globs in hot files.  ? will match a single character, * will match any number of characters and [] can be used for ranges or sets of characters.  For example, [0-9] will match a single digit, zero through nine inclusive, in a filename.
+
+h2. Sample
+
 Here's a quick, annotated sample (yes, the .flashbake file format supports comments and blank lines):
 
 <pre>
