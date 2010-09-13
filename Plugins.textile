@@ -8,12 +8,16 @@ There are four stock plugins:
 * flashbake.plugins.uptime:UpTime
 * flashbake.plugins.feed:Feed
 
+These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
+
 In git, there are two additional plugins:
 
 * flashbake.plugins.microblog:Twitter
 * flashbake.plugins.microblog:Identica
 
-These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
+These require both the <tt>plugins:</tt> lines <em>and</em> a "modification to setup.py":http://is.gd/lROX 
+
+Your <tt>plugins:</tt> entries might look like this:
 
 <pre>
 plugins:flashbake.plugins.timezone:TimeZone,flashbake.plugins.weather:Weather
@@ -64,14 +68,14 @@ As of 0.22 these have been renamed.
 
 As of 0.22, if you use the feed plugin, feed_url must be specified.
 
-h2. flashbake.plugins.microblog:Twitter
+h2. flashbake.plugins.microblog:Twitter (DEV ONLY)
 
 The Twitter plugin pulls items from a single user's public Twitter feed. It requires some addition lines in your .flashbake configuration file:
 
 * twitter_user:<userid> - where <userid> is the Twitter user's ID as seen in @replies 
 * twitter_limit:<number of items> - (optional) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
 
-h2. flashbake.plugins.microblog:Identica
+h2. flashbake.plugins.microblog:Identica (DEV ONLY)
 
 The Identica plugin pulls items from a single user's public Identi.ca feed. It requires some addition lines in your .flashbake configuration file:
 
