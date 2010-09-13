@@ -50,7 +50,7 @@ Now you can use setuptools' easy_install to satisfy the "enum" dependency.
 sudo easy_install enum
 </pre>
 
-h2. Instal
+h2. Install
 
 The scripts themselves make use of Python's nice installation capabilities.  To install download the tarball from the Download page, explode it, and run 
 
