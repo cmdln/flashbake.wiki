@@ -1,5 +1,5 @@
 Ask me a question and I'll answer (also need to harvest from my own personal email).
-[[Page]]
+
 * "How do I prepare a directory for use with flashbake?":#1
 * "Do I have to work with each project directory individually?":4
 * "How do I see the history of a file?":#2
@@ -16,7 +16,7 @@ For the sake of example, let's say you have a directory called /home/joe/project
 # You should see <pre>Reinitialized existing Git repository in /home/joe/projects/foo/.git/</pre>
 # <pre>vim .flashbake</pre>
 Feel free to use the editor of your choice in place of vim.
-# Write out the options and hot files per the Configuration page then save the file.
+# Write out the options and hot files per the [[Configuration]] page then save the file.
 
 That's it.  /home/joe/projects is now a git repository and should have a valid flashbake configuration.  You should now be able to run
 
