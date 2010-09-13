@@ -26,7 +26,7 @@ h2. Dependencies
 
 As of version 0.20, flashbake has some external, Python dependencies that will need to be installed.
 
-h2. Linux
+h3. Linux
 
 On apt-get or yum systems, you can install Python's setuptools module which comes with the package "python-setuptools".
 
@@ -38,19 +38,19 @@ or
 sudo yum install python-setuptools
 </pre>
 
-h2. OS X
+h3. OS X
 
-The Python that comes bundled with OS X already has the setuptools module.  If you installed Python from MacPorts, it will change your site packages over to a location under /opt/ and you will need to explicitly install setuptools.
+The Python that comes bundled with OS X already has the setuptools module.  I would recommend against using the MacPorts python packages at this time.  The py-setuptools port doesn't appear to be up to date.
 
-<pre>
- sudo port install py-setuptools
-</pre>
+h3. All
 
 Now you can use setuptools' easy_install to satisfy the "enum" dependency.
 
 <pre>
 sudo easy_install enum
 </pre>
+
+h2. Instal
 
 The scripts themselves make use of Python's nice installation capabilities.  To install download the tarball from the Download page, explode it, and run 
 
