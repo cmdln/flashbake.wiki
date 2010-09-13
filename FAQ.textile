@@ -1,12 +1,9 @@
 Ask me a question and I'll answer (also need to harvest from my own personal email).
-
-h2. "How do I prepare a directory for use with flashbake?":#1
-
-h2. "Do I have to work with each project directory individually?":4
-
-h2. "How do I see the history of a file?":#2
-
-h2. "Does git or flashbake work with non-test files?":#3
+[[Page]]
+* "How do I prepare a directory for use with flashbake?":#1
+* "Do I have to work with each project directory individually?":4
+* "How do I see the history of a file?":#2
+* "Does git or flashbake work with non-test files?":#3
 
 h2(#1). How do I prepare a directory for use with flashbake?
 
