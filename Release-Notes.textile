@@ -2,6 +2,8 @@ h2. 0.22
 
 2/26/2009 - Plugins
 
+This version completes the move to the setuptools module for installation which should simplify the install, removing the need to install the dependencies by hand.  See the Installation page for the latest info.
+
 Plugin support is ready for plugin consumption.  Plugins should extend flashbake.plugins.AbstractMessagePlugin, see the Plugins page for more details on the protocol.  The names and options for the stock plugins have also changed, see the Plugin page for these details too.
 
 This version adds support for a shared control file, ~.flashbake/config.  If present, this file will be read and then the project's .flashbake file will be read and added to it.
