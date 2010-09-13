@@ -1,0 +1,15 @@
+As of version 0.20, flashbake has some external dependencies that will need to be installed.  You can use Python's easy_instsall to satisfy these dependencies.  You may need to install easy_install, first.  Under Linux, install the python-setup package.
+
+<pre>
+easy_install enum
+</pre>
+
+The scripts themselves make use of Python's nice installation capabilities.  To install download the tarball from the Download page, explode it, and run 
+
+<pre>
+sudo python setup.py install
+</pre>
+
+in that exploded directory.
+
+You can also download the sources, either from the Head or one of the tags, and run the above line in the source project.  You can run flashbake from the source directory as "./bin/flashbake" but you must satisfy the external dependencies, first.
