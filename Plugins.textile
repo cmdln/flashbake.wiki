@@ -1,22 +1,31 @@
 As of version 0.20, all of the parts of the commit message flashbake generates come from plugins.
+As of version 0.22, the names of the stock plugins changed.  This reflects the shift to implementing them as classes rather than modules.
 
 There are four stock plugins:
 
-flashbake.plugins.timezone
-flashbake.plugins.weather
-flashbake.plugins.uptime
-flashbake.plugins.feed
+flashbake.plugins.timezone:TimeZone
+flashbake.plugins.weather:Weather
+flashbake.plugins.uptime:UpTime
+flashbake.plugins.feed:Feed
 
 These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
 
 <pre>
-plugins:flashbake.plugins.timezone,flashbake.plugins.weather
-plugins:flashbake.plugins.feed
+plugins:flashbake.plugins.timezone:TimeZone,flashbake.plugins.weather:Weather
+plugins:flashbake.plugins.feed:Feed
 </pre>
 
 flashbake will combine multiple "plugins:" lines to create the total list of plugins to use.
 
-h2. flashbake.plugins.timezone
+h2. Implementing Plugins
+
+Plugins should extend the class flashbake.plugins.AbstractMessagePlugin.  If a plugin uses the network, it should implementing an __init__ that takes a plugin_spec string and call the super __init__ passing in that string along with a True argument to indicate the plugin is connectable.  See Feed and Weather for examples.
+
+A plugin may implement an init method that takes a ControlConfig argument.  In the init(self, config) method, the plugin may call the parent's requireproperty and optionalproperty methods.  These methods take a name argument, the name of an option in the control file that should be set as a property on the plugin itself.  optionalproperty also takes an optional argument, a type, to which the option value string will be coerced.  See Feed for examples of both of these methods being used.
+
+There is also a shareproperty method from the flashbake.ControlConfig class that sets the option as a property on the config instance and on the plugin.  See Weather for an example.
+
+h2. flashbake.plugins.timezone:TimeZone
 
 This plugin just adds the configured time zone on your computer to the commit message.  It tries a few things to determine the timezone.
 
