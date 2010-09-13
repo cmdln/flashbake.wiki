@@ -4,7 +4,7 @@ Right now, the simplest way to run flashbake is with a scheduler, like cron.  Th
 
 h1. Using Cron
 
-When run under cron the optional quiet period starts to make since. For example, say you have a project in ~/my_novel/ that you want to track. Add a cron job like:
+When run under cron the optional quiet period starts to make sense. For example, say you have a project in ~/my_novel/ that you want to track. Add a cron job like:
 
 <pre>
 15/* * * * * flashbake ~/my_novel 5 > /dev/null
