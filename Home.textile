@@ -4,8 +4,8 @@ You can view the history and motivation on the "original page":http://bitbucketl
 
 The docs are broken out into the following pages:
 
-* Installation - How to get flashbake installed
-* Configuration - How to configure a project directory
-* Running - Ways to run flashbake
-* Plugins - Details on the stock plugins and their configuration options
-* Release Notes - What has changed with each version and why
+* [[Installation]] - How to get flashbake installed
+* [[Configuration]] - How to configure a project directory
+* [[Running]] - Ways to run flashbake
+* [[Plugins]] - Details on the stock plugins and their configuration options
+* [[Release Notes]] - What has changed with each version and why
