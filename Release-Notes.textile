@@ -6,6 +6,8 @@ This version completes the move to the setuptools module for installation which 
 
 Plugin support is ready for plugin consumption.  Plugins should extend flashbake.plugins.AbstractMessagePlugin, see the Plugins page for more details on the protocol.  The names and options for the stock plugins have also changed, see the Plugin page for these details too.
 
+The feed plugin should now work with Atom as well as RSS.  It uses the feedparser module so should work on many more feeds than the original code did.
+
 This version adds support for a shared control file, ~.flashbake/config.  If present, this file will be read and then the project's .flashbake file will be read and added to it.
 
 This version fixes an issue with running under Python 2.4.
