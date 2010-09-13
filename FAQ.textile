@@ -1,4 +1,4 @@
-Ask me a question and I'll answer (also need to harvest from my own personal email).
+Ask me a question and I'll answer it here if it seems like a general enough question to help others.
 
 * "How do I prepare a directory for use with flashbake?":#1
 * "Do I have to work with each project directory individually?":4
