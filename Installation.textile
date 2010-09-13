@@ -16,11 +16,15 @@ sudo yum install git
 
 h3. OS X
 
-I highly recommend MacPorts and if you use it you can just run
+I highly recommend "MacPorts":http://macports.org.  Download the binary installer appropriate for the version of Mac OS X you are running and following their "installation instructions":http://www.macports.org/install.php.  Usually that consists of saving a .dmg file, opening it, and opening up the .pkg file which kicks of the standard installer tool.
+
+As of 5/9/2009, flashbake is available as a "package":http://trac.macports.org/browser/trunk/dports/devel/flashbake/Portfile within MacPorts maintained by "ram":http://trac.macports.org/wiki/ram.
 
 <pre>
-sudo port install git-core
+sudo port install flashbake
 </pre>
+
+Installing via MacPorts also takes care of all of the dependencies, you only need to install the flashbake port itself; that's it!
 
 h2. Dependencies
 
