@@ -6,9 +6,9 @@ I also want to thank all of the early adopters who helped improve the code and
 the documentation by simply asking questions and using the software.
 
 To date, I've also had a few contributors who have helped by submitting patches:
-Vaskin Kissoyan - docs
-Ben Snider, bensnider.com - the original code for microblogs.py, docs
-garthrk, github.org/garthrk - random fixes and tests, docs
+* Vaskin Kissoyan - docs
+* Ben Snider, bensnider.com - the original code for microblogs.py, docs
+* garthrk, github.org/garthrk - random fixes and tests, docs
 
 
 I want to give a special thanks to Jonathan Coulton, Brad Turcotte and Beatnik
