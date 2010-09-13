@@ -11,7 +11,7 @@ These are enabled by adding the a "plugins:" line or lines to your .flashbake fi
 
 <pre>
 plugins:flashbake.plugins.timezone,flashbake.plugins.weather
-plugins:flashbake.plugins.fee
+plugins:flashbake.plugins.feed
 </pre>
 
 flashbake will combine multiple "plugins:" lines to create the total list of plugins to use.
