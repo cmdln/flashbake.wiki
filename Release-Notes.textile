@@ -7,6 +7,8 @@ h2. 0.20
 * "notice_to:" is now optional.  Leave it out of ".flashbake" to disable email notices.
 * Figuring out the timezone on a Mac should work, please help me test.  This will make the flashbake.plugins.timezone and flashbake.plugins.weather plugins work on OS X.
 
+This version now has a dependency on the Python enum package, see the Installation page.
+
 I have not started on Windows compatibility, yet, though I have several volunteers to help me test.
 
 I am still working on the protocol for third party plugins, that should come soon.
