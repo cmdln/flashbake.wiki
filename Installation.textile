@@ -24,7 +24,7 @@ sudo port install git-core
 
 h2. Dependencies
 
-As of version 0.22, flashbake uses the setuptools in its setup.py script so the normal installation should automatically take care the modules on which flashbake now relies.  The setuptools module itself still needs to be installed, as below, manually before installing flashbake itself.
+As of version 0.22.2, flashbake uses the setuptools in its setup.py script so the normal installation should automatically take care the modules on which flashbake now relies.  The setuptools module itself still needs to be installed, as below, manually before installing flashbake itself.
 
 h3. Linux
 
