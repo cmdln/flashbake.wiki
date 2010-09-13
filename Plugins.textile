@@ -96,7 +96,7 @@ h2. flashbake.plugins.location:Location (as of 0.25)
 
 This plugin doesn't require any additional options but it does require a network connection.  Accuracy of the plugin is limited by the free database it uses to convert your network address into a location.
 
-h2. flashbake.plugins.scrivener:Scrivener*
+h2. flashbake.plugins.scrivener:Scrivener(File,WordcountFile,WordcountMessage)
 
 h3. Scrivener Preferences
 
