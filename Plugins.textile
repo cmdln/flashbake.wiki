@@ -7,9 +7,11 @@ There are many stock plugins:
 * flashbake.plugins.weather:Weather
 * flashbake.plugins.uptime:UpTime
 * flashbake.plugins.feed:Feed
+* flashbake.plugins.growl:Growl
 * flashbake.plugins.microblog:Twitter
 * flashbake.plugins.microblog:Identica
 * flashbake.plugins.music:Banshee
+* flashbake.plugins.music:iTunes
 * flashbake.plugins.location:Location
 * flashbake.plugins.scrivener:ScrivenerFile
 * flashbake.plugins.scrivener:ScrivenerWordcountFile
@@ -141,3 +143,16 @@ Wordcount: MyDocument.scriv
    - Synopsis                   285
    - Notes                     2327
    - All                      62775
+
+h2. flashbake.plugins.music:iTunes (as of 0.26)
+
+There is no configuration for this plugin.  If iTunes is open and playing a track, the plugin will add a line with that info to the commit message.  Otherwise, it will indicate that iTunes is not open.
+
+h2. flashbake.plugins.growl:Growl (as of 0.26)
+
+Configuration of this plugin is optional.  If totally omitted, then the user must be logged in and have Growl running.  You must install the growlnotify program to use this plugin, the program is included in the Extras folder in the Growl .dmg file.  The optional config properties are:
+* growl_host: specify a remote host to send Growl notices
+* growl_port: specify the port of a remote host running Growl
+* growl_password: it is recommended that you use a password when enabling remote notices with Growl, use this property to supply that password for a remote host
+* growl_growlnotify: specify the path to the growlnotify program
+* growl_title_prefix: specify a prefix to the title field in the Growl notices, defaults to "fb"
