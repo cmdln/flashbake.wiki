@@ -30,7 +30,7 @@ If you run
 flashbake -d ~/my_novel
 </pre>
 
-flashbake will perform a dry run, doing everything but updating git.  With the -v/--verbose flag this is helpful for diagnosing problems.  The <code>-d/--dryrun</code> switch is available as of 0.20.
+flashbake will perform a dry run, doing everything but updating git.  With the <code>-v/--verbose</code> flag this is helpful for diagnosing problems.  The <code>-d/--dryrun</code> switch is available as of 0.20.
 
 The verbose switch simply increases what flashbake reports to the console. I mention it in case you give flashbake a try and want to contact me for help. Capturing that verbose output and including it in help requests will ensure a quicker response and hopefully a faster fix.
 
