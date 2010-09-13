@@ -1,0 +1,39 @@
+The focus of flashbake is generating automatic commit messages so you don't have to provide any information when your changes are committed to git.  I will be exploring other ways of using this main capability of flashbake, such as as commit hooks to git itself or perhaps as part of an editor plugin.
+
+flashbake can be run manually, especially with the -v or --verbose flag to see what it is doing.  "flashbake -h" or "flashbake --help" will show all of the flags you can set, manually.  The -c/--context and -d/--dryrun flags are especially useful for diagnosing problems.
+
+Right now, the simplest way to run flashbake is with a scheduler, like cron.
+
+h1. Using Cron
+
+When run under cron the optional quiet period starts to make since. For example, say you have a project in ~/my_novel/ that you want to track. Add a cron job like:
+
+<pre>
+15/* * * * * flashbake ~/my_novel 5 > /dev/null
+</pre>
+
+Cron will then run flashbake every fifteen minutes and commit any changes to hot files in the project that have not been changed in the last 5 minutes. If there have been recent changes, flashbake will pick them up next time cron runs it, assuming the files haven't been edited within five minutes of that invocation. You can tweak that quiet interval argument to make flashbake more greedy, committing more often, or more cautious, waiting until edits have stopped for a considerable duration. I encourage some experimentation to find what suits you.
+
+You can also completely disable the quiet period behavior by using the value 0 or, as of version 0.19, completely omitting the quiet period argument. Disabling the quiet period means that when cron runs flashbake, all outstanding changes to hot files in a project will be committed.
+
+h2. Usage
+
+If you run
+
+<pre>
+flashbake -c ~/my_novel
+</pre>
+
+flashbake will not commit any changes, rather it will show you the commit message it would generate if run normal. This is useful for checking that you've entered the options in the control file correctly and checking the commit message contents. As I work on the plugin system, this will also be useful for plugin authors to check their output.
+
+If you run
+
+<pre>
+flashbake -d ~/my_novel
+</pre>
+
+flashbake will perform a dry run, doing everything but updating git.  With the -v/--verbose flag this is helpful for diagnosing problems.  The -d/--dryrun switch is available as of 0.20.
+
+The verbose switch simply increases what flashbake reports to the console. I mention it in case you give flashbake a try and want to contact me for help. Capturing that verbose output and including it in help requests will ensure a quicker reponse and hopefully a faster fix.
+
+I will document new options, here, as they become available and try to note in which version they were added.
