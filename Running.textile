@@ -7,7 +7,7 @@ h1. Using Cron
 When run under cron the optional quiet period starts to make sense. For example, say you have a project in ~/my_novel/ that you want to track. Add a cron job like:
 
 <pre>
-15/* * * * * flashbake ~/my_novel 5 > /dev/null
+*/15 * * * * flashbake ~/my_novel 5 > /dev/null
 </pre>
 
 Cron will then run flashbake every fifteen minutes and commit any changes to hot files in the project that have not been changed in the last 5 minutes. If there have been recent changes, flashbake will pick them up next time cron runs it, assuming the files haven't been edited within five minutes of that invocation. You can tweak that quiet interval argument to make flashbake more greedy, committing more often, or more cautious, waiting until edits have stopped for a considerable duration. I encourage some experimentation to find what suits you.
