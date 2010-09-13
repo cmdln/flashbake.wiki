@@ -1,0 +1,8 @@
+* Write a simplified GUI for reviewing history
+* Test and fix Windows support
+* Use Skyhookwireless for geolocation based on internet connection
+* Add an option to handle all files in a repository
+* Modularize the git code so other VCS could be supported
+* Build Gedit, vim plugins
+* Investigagte VCS commit hook scripts
+* Research a possible FUSE module
