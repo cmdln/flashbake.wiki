@@ -1,12 +1,16 @@
 Ask me a question and I'll answer (also need to harvest from my own personal email).
 
 h2. "How do I prepare a directory for use with flashbake?":#1
+
+h2. "Do I have to work with each project directory individually?":4
+
 h2. "How do I see the history of a file?":#2
+
 h2. "Does git or flashbake work with non-test files?":#3
 
 h2(#1). How do I prepare a directory for use with flashbake?
 
-For the sake of example, let's say you have a directory called /home/joe/projects that contains files you want to control with flashbake and git.
+For the sake of example, let's say you have a directory called /home/joe/projects that contains files you want to control with flashbake and git.  /home/joe/projects is what the rest of the documentation refers to as a project directory.  Once you complete the steps below, it will also be a git repository or repo.
 
 # Make sure you have followed the full installation instructions, including git itself, python-setuptools and flashbake.
 # Open your terminal program of choice.
@@ -64,3 +68,29 @@ possible.
 
 Certainly if anyone knows of an easier to use git history tool or is working on
 one, let me know.
+
+h2(#4). Do I have to work with each project directory individually?
+
+For the time being, yes.  If you have project directories /home/joe/projects and
+/home/joe/pim, then you'd need to manually run
+
+<pre>flashbake /home/joe/projects</pre>
+
+or
+
+<pre>flashbake /home/joe/pin</pre>
+
+or set up a cron file like
+
+<pre>
+*/15 * * * * flashbake /home/joe/projects 10
+*/15 * * * * flashbake /home/joe/pim 10
+</pre>
+
+You *could* make /home/joe a project directory and git repo.  If you do, then
+the hot files list would be longer and the filenames themselves will also be
+longer.  You also would not be able to have custom message plugins for each
+project since you'd have one, larger project.
+
+A future release may provide more or better scripts for users who have multiple
+projects.
