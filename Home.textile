@@ -1,5 +1,21 @@
 All of the documentation is now located, here, and maintained as a wiki so hopefully it can be collaboratively maintained.
 
+h1. Installation
+
+With the forthcoming version, flashbake will have some external dependencies that will need to be installed.  You can use Python's easy_instsall to satisfy these dependencies.  You may need to install easy_install, first.  Under Linux, install the python-setup package.
+
+<pre>
+easy_install enum
+</pre>
+
+The published version uses Python's nice installation capabilities.  To install the scripts themselves, download the tarball, explode it, and run 
+
+<pre>
+sudo python setup.py install
+</pre>
+
+in that exploded directory.
+
 h1. Using Cron
 
 Flashbake can be run manually to generate a commit but is most effectively when run by a scheduler, such as cron. That is also when the quiet period starts to make since. For example, say you have a project in ~/my_novel/ that you want to track. Add a cron job like:
