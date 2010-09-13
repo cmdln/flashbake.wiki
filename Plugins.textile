@@ -1,0 +1,46 @@
+As of version 0.20, all of the parts of the commit message flashbake generates come from plugins.
+
+There are four stock plugins:
+
+flashbake.plugins.timezone
+flashbake.plugins.weather
+flashbake.plugins.uptime
+flashbake.plugins.feed
+
+These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
+
+<pre>
+plugins:flashbake.plugins.timezone,flashbake.plugins.weather
+plugins:flashbake.plugins.fee
+</pre>
+
+flashbake will combine multiple "plugins:" lines to create the total list of plugins to use.
+
+h2. timezone
+
+This plugin just adds the configured time zone on your computer to the commit message.  It tries a few things to determine the timezone.
+
+# First it looks for an environment variable, TZ, which many Linux distros set.
+# If that is not set, it will look for a file, "/etc/timezone", and try to read it.  Other Linux distros will create and write this file.
+# If that fails, it will look for a symbolic link, "/etc/localtime", and parse the name of the file to which it points.  This is common on Macs.
+# It will look for a line, "timezone:" in the project's flashbake file and use that if present.
+
+If all of these fail, then it will write a line to that effect in the commit message.
+
+h2. weather
+
+This plugin uses the same logic as the timezone plugin to get a timezone value.  It then parses that as the most common timezone names follow the form of "Continent/City_name".  It will parse out the city and fix it to drop out the underscore, if there is one.  It then calls an undocumented Google API to get weather data as an XML file which it parses to construct a nice, readable line for the commit message.
+
+h2. uptime
+
+This plugin read the file, "/proc/uptime", and parses its contents to generate a human readable amount of time that your computer has been up and running.  This plugin will only work on Linux.
+
+h2. feed
+
+This plugin requires some addition lines in your .flashbake configuration file.
+
+* feed:<url> - where <url> is the URL to an RSS feed that you want the plugin to read.  It can be any RSS feed, but most likely you'll want to use the one for your blog.  As of 0.20, the feed must be RSS,  Atom feeds won't work.  I am planning on fixing this in a future version.
+* author:<author's name> - where <author's name> is the name of the author in the feed, exactly as it appears in the feed.  The plugin will only output feed items that match this author value.
+* limit:<number of items> - where <number of items> is the maximum number of items to pull from the feed.
+
+As of 0.20, if you use the feed plugin, all three configuration lines must be specified.  In a future version of flashbake, I will make the author line optional and maybe the limit, with some documented default for the maximum items to pull.
