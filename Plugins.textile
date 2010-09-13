@@ -3,10 +3,15 @@ As of version 0.22, the names of the stock plugins changed.  This reflects the s
 
 There are four stock plugins:
 
-flashbake.plugins.timezone:TimeZone
-flashbake.plugins.weather:Weather
-flashbake.plugins.uptime:UpTime
-flashbake.plugins.feed:Feed
+* flashbake.plugins.timezone:TimeZone
+* flashbake.plugins.weather:Weather
+* flashbake.plugins.uptime:UpTime
+* flashbake.plugins.feed:Feed
+
+In git, there are two additional plugins:
+
+* flashbake.plugins.microblog:Twitter
+* flashbake.plugins.microblog:Identica
 
 These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
 
@@ -58,3 +63,17 @@ As of 0.22 these have been renamed.
 * feed_limit:<number of items> - (optional as of 0.22) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
 
 As of 0.22, if you use the feed plugin, feed_url must be specified.
+
+h2. flashbake.plugins.microblog:Twitter
+
+The Twitter plugin pulls items from a single user's public Twitter feed. It requires some addition lines in your .flashbake configuration file:
+
+* twitter_user:<userid> - where <userid> is the Twitter user's ID as seen in @replies 
+* twitter_limit:<number of items> - (optional) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
+
+h2. flashbake.plugins.microblog:Identica
+
+The Identica plugin pulls items from a single user's public Identi.ca feed. It requires some addition lines in your .flashbake configuration file:
+
+* identica_user:<userid> - where <userid> is the Identi.ca user's ID as seen in @replies 
+* identica_limit:<number of items> - (optional) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
