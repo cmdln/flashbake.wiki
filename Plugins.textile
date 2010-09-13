@@ -16,7 +16,7 @@ plugins:flashbake.plugins.fee
 
 flashbake will combine multiple "plugins:" lines to create the total list of plugins to use.
 
-h2. timezone
+h2. flashbake.plugins.timezone
 
 This plugin just adds the configured time zone on your computer to the commit message.  It tries a few things to determine the timezone.
 
@@ -27,15 +27,15 @@ This plugin just adds the configured time zone on your computer to the commit me
 
 If all of these fail, then it will write a line to that effect in the commit message.
 
-h2. weather
+h2. flashbake.plugins.weather
 
 This plugin uses the same logic as the timezone plugin to get a timezone value.  It then parses that as the most common timezone names follow the form of "Continent/City_name".  It will parse out the city and fix it to drop out the underscore, if there is one.  It then calls an undocumented Google API to get weather data as an XML file which it parses to construct a nice, readable line for the commit message.
 
-h2. uptime
+h2. flashbake.plugins.uptime
 
 This plugin read the file, "/proc/uptime", and parses its contents to generate a human readable amount of time that your computer has been up and running.  This plugin will only work on Linux.
 
-h2. feed
+h2. flashbake.plugins.feed
 
 This plugin requires some addition lines in your .flashbake configuration file.
 
