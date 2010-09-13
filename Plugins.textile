@@ -1,21 +1,17 @@
 As of version 0.20, all of the parts of the commit message flashbake generates come from plugins.
 As of version 0.22, the names of the stock plugins changed.  This reflects the shift to implementing them as classes rather than modules.
 
-There are four stock plugins:
+There are many stock plugins:
 
 * flashbake.plugins.timezone:TimeZone
 * flashbake.plugins.weather:Weather
 * flashbake.plugins.uptime:UpTime
 * flashbake.plugins.feed:Feed
-
-These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
-
-In git, there are two additional plugins:
-
 * flashbake.plugins.microblog:Twitter
 * flashbake.plugins.microblog:Identica
+* flashbake.plugins.music:Banshee
 
-These require both the <tt>plugins:</tt> lines <em>and</em> a "modification to setup.py":http://is.gd/lROX 
+These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
 
 Your <tt>plugins:</tt> entries might look like this:
 
@@ -27,6 +23,8 @@ plugins:flashbake.plugins.feed:Feed
 flashbake will combine multiple "plugins:" lines to create the total list of plugins to use.
 
 h2. Implementing Plugins
+
+Plugins must be implemented in Python.  If you create a ~/.flashbake/plugins/ directory, flashbake will add that to its Python path so any modules and classes there can be loaded.  There is also a -p PLUGIN_DIR, --plugins=PLUGIN_DIR option if you want to specify some additional location.  You do not need either the plugins directory in your home directory or the plugins option for the stock plugins to work, those are made available to Python and flashbake by following the proper installation.  Also, if you are familiar with Python, you can make your modules available on its lookup path through any number of other means.
 
 Plugins should extend the class flashbake.plugins.AbstractMessagePlugin.  If a plugin uses the network, it should implementing an __init__ that takes a plugin_spec string and call the super __init__ passing in that string along with a True argument to indicate the plugin is connectable.  See Feed and Weather for examples.
 
@@ -68,16 +66,23 @@ As of 0.22 these have been renamed.
 
 As of 0.22, if you use the feed plugin, feed_url must be specified.
 
-h2. flashbake.plugins.microblog:Twitter (DEV ONLY)
+h2. flashbake.plugins.microblog:Twitter (as of 0.23)
 
 The Twitter plugin pulls items from a single user's public Twitter feed. It requires some addition lines in your .flashbake configuration file:
 
 * twitter_user:<userid> - where <userid> is the Twitter user's ID as seen in @replies 
 * twitter_limit:<number of items> - (optional) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
 
-h2. flashbake.plugins.microblog:Identica (DEV ONLY)
+h2. flashbake.plugins.microblog:Identica (as of 0.23)
 
 The Identica plugin pulls items from a single user's public Identi.ca feed. It requires some addition lines in your .flashbake configuration file:
 
 * identica_user:<userid> - where <userid> is the Identi.ca user's ID as seen in @replies 
 * identica_limit:<number of items> - (optional) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
+
+h2. flashbake.plugins.music:Banshee (as of 0.23)
+
+This plugin fetches the most recent tracks played by the Banshee music player.  It supports some optional properties in your .flashbake configuration file:
+
+* banshee_db:<path to alternate banshee.db> - by default the plugin looks for ~/.config/banshee-1/banshee.db but if you know your database file is somewhere else, this lets you specify it
+* banshee_limit:<limit> - by default, the plugin pulls the last three tracks played (this doesn't include the currently playing track), you can configure it to pull more
