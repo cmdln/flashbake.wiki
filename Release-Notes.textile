@@ -6,7 +6,9 @@ Simple globs are now supported.  ? matches any single character in a filename, *
 
 Thanks to Ben Snider, there are now stock plugins for Twitter and Identica in the flashbake.plugins.microblog module.  There is also a new plugin specifically for Banshee, the music player, in flashbake.plugins.music.  I'll add other music players as I have time.  The Plugins page has been updated.
 
-garthrk also contributed some fixes, in particular for a nasty infinite loop problem on OS X.
+There is now support for a shared control file, ~/.flashbake/config.  This file, if present, will get read first, then the project specific version.  There are a few gotchas, however, to this central file.  If you name a plugin both in the central file and the project file, it will get run twice.  Plugin options will use the project file value if they are duplicated (I think).  You can put hot files into the central file but they will be evaulated against the project directory so probably won't be very useful if you have more than one project.  You still must have a project specifiec .flashbake file, anyway.
+
+garthrk also contributed some fixes, in particular for a nasty infinite loop problem on OS X.  I have fixed some other some issues too, in particular making debug messages clearer.
 
 h2. 0.22.2
 
