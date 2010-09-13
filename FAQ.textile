@@ -3,7 +3,7 @@ Ask me a question and I'll answer it here if it seems like a general enough ques
 * "How do I prepare a directory for use with flashbake?":#1
 * "Do I have to work with each project directory individually?":4
 * "How do I see the history of a file?":#2
-* "Does git or flashbake work with non-test files?":#3
+* "Does git or flashbake work with non-text files?":#3
 
 h2(#1). How do I prepare a directory for use with flashbake?
 
@@ -37,12 +37,12 @@ odd for a non-hacker to use, it does allow you to drill down to a file of
 interesting and move forward and backwards along its history.  My best advice at
 the moment is to experiment.
 
-h2(#3). Does git or flashbake work with non-test files?
+h2(#3). Does git or flashbake work with non-text files?
 
 flashbake doesn't care what kinds of files you work with.
 
 git will work with files other than text files but things get a
-bit...complicated with non-test files.  The issue is that non-text, or binary,
+bit...complicated with non-text files.  The issue is that non-text, or binary,
 files cannot be easily compared to see what is different.
 
 This means that git cannot store just the differences as a file changes.  It
