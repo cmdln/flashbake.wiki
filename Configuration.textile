@@ -40,3 +40,7 @@ The smtp support is for emailing a notice when there is a problem, either an err
 I am open to suggestions for other ways of notifying when there is an error or problem that needs manual attention.
 
 If a hot file exists but is not being tracked by git, yet, then flashbake will take care of the git details to have it start tracking that new file.  This will most commonly be the case when you add a file and first add it to .flashbake.  You can manually use "git add" if you are familiar with git but it is unnecessary.
+
+h2. Next
+
+* [[Running]] - Ways to run flashbake
