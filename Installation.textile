@@ -1,4 +1,8 @@
-First, install git.
+h2. Install git
+
+h3. Linux
+
+Use either
 
 <pre>
 sudo apt-get install git-core
@@ -10,9 +14,21 @@ or
 sudo yum install git
 </pre>
 
+h3. OS X
+
+I highly recommend MacPorts and if you use it you can just run
+
+<pre>
+sudo port install git-core
+</pre>
+
+h2. Dependencies
+
 As of version 0.20, flashbake has some external, Python dependencies that will need to be installed.
 
-On apt-get or yum systems, you can install Python's easy_install system which comes with the package "python-setuptools".
+h2. Linux
+
+On apt-get or yum systems, you can install Python's setuptools module which comes with the package "python-setuptools".
 
 <pre>
 sudo apt-get install python-setuptools
@@ -22,7 +38,15 @@ or
 sudo yum install python-setuptools
 </pre>
 
-Now you can use Python's easy_install to satisfy the "enum" dependency.
+h2. OS X
+
+The Python that comes bundled with OS X already has the setuptools module.  If you installed Python from MacPorts, it will change your site packages over to a location under /opt/ and you will need to explicitly install setuptools.
+
+<pre>
+ sudo port install py-setuptools
+</pre>
+
+Now you can use setuptools' easy_install to satisfy the "enum" dependency.
 
 <pre>
 sudo easy_install enum
