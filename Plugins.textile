@@ -10,6 +10,10 @@ There are many stock plugins:
 * flashbake.plugins.microblog:Twitter
 * flashbake.plugins.microblog:Identica
 * flashbake.plugins.music:Banshee
+* flashbake.plugins.location:Location
+* flashbake.plugins.scrivener:ScrivenerFile
+* flashbake.plugins.scrivener:ScrivenerWordcountFile
+* flashbake.plugins.scrivener:ScrivenerWordcountMessage
 
 These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
 
@@ -87,3 +91,53 @@ This plugin fetches the most recent tracks played by the Banshee music player an
 * banshee_db:<path to alternate banshee.db> - by default the plugin looks for ~/.config/banshee-1/banshee.db but if you know your database file is somewhere else, this lets you specify it
 * banshee_limit:<limit> - by default, the plugin pulls the last three tracks played (this doesn't include the currently playing track), you can configure it to pull more
 * banshee_last_played_format:<format> - if ommitted, the last played time is output per the C locale, if specified use format symbols similar the the unix date command (%H for hour, %M for minute, etc.)
+
+h2. flashbake.plugins.location:Location (as of 0.25)
+
+This plugin doesn't require any additional options but it does require a network connection.  Accuracy of the plugin is limited by the free database it uses to convert your network address into a location.
+
+h2. flashbake.plugins.scrivener:Scrivener*
+
+h3. Scrivener Preferences
+
+Before activating the plugin you'll want to open Scrivener.  Under
+Preferences -> General ensure "Enable Subversion/CVS-compatible saving
+(slower)" is checked.
+
+If you are just activating this setting, you may wish to force a save of
+your Scrivener project (Cmd-S).
+
+h3. Flashbake Configuration
+
+h4. Adding the plugin(s)
+
+Add the following to your "plugins:" entry in your .flashbake (or
+~/.flashbake/config) file:
+
+flashbake.plugins.scrivener:ScrivenerFile,flashbake.plugins.scrivener:ScrivenerWordcountFile,flashbake.plugins.scrivener:ScrivenerWordcountMessage
+
+
+The order *is* important.
+
+(NOTE: the ScrivenerWordcount* plugins require 'textutil' to be
+available which should be standard on Mac OS X 10.4+.)
+
+h4. Adding your Document
+
+Add either "*.scriv" or "MyDocument.scriv" (where "MyDocument" is the
+name of your scrivener document) to your .flashbake file.
+
+h4. Test
+
+You may wish to test that the plugin is working by running:
+
+$ flashbake --dryrun --context /path/to/project
+
+You should see something similar to this in the output:
+
+
+Wordcount: MyDocument.scriv
+   - Content                  60165
+   - Synopsis                   285
+   - Notes                     2327
+   - All                      62775
