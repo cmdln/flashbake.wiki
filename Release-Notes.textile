@@ -1,3 +1,11 @@
+h2. 0.26 - purge, location message plugin, iTunes plugin, notifications protocol, Growl plugin
+
+There is now a purge capability that can be manually invoked to remove any files deleted from the repository that are listed via a glob.  This is most useful when working with authoring software that adds, changes and removes files behind the scenes.  The Scrivener file plugin has been updated to use the purge function automatically, to clean out files Scrivener removes as the result of empty the application's internal trash or merging parts of a project.
+
+I have incorporated Andrew Wheiss' iTunes plugin alongside the existing Banshee plugin.  Use the plugin spec, flashbake.plugins.music.iTunes, in your .flashbake file to activate the new plugin.  It has only been tested on OS X and relies on AppleScript being present.  The plugin reports on the currently playing file, if there is one.
+
+Another plugin protocol has been added, for extensible notifications.  The email plugin has been reworked to use this new protocol.  A plugin for Growl has also been added that uses the protocol.  The Growl plugin has been tested on OS X and will issue notices of valid commits as well as problems that may need attention.
+
 h2. 0.25 - File plugins including one for Scrivener, location message plugin
 
 This release include a new protocol for file plugins.  A file plugin runs before the git automation can can programatically update the hot files list to better deal with types of projects, like OS X bundles, where the file list may be deterministic but unknown ahead of time.  Scrivener fits that bill very well and thanks to jpenney, flashbake now can support Scrivener projects with a new set of plugins.  See the Plugins page.
