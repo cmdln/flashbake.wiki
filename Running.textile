@@ -14,11 +14,13 @@ Cron will then run flashbake every fifteen minutes and commit any changes to hot
 
 You can also completely disable the quiet period behavior by using the value 0 or, as of version 0.19, completely omitting the quiet period argument. Disabling the quiet period means that when cron runs flashbake, all outstanding changes to hot files in a project will be committed.
 
-If you are running on Mac OSX, be advised that the path/shell in the default cron is anemic.  You should add a PATH= line in your crontab file with at least the path to the flashbake directory and the path to git.  Add the below line to the beginning of your crontab assuming flashbake is in the default path.
+If you are running on Mac OSX, be advised that the path/shell in the default cron is anemic.  You should add a PATH= line in your crontab file with at least the path to the flashbake directory.  Add the below line to the beginning of your crontab assuming flashbake is in the default path.  You can use the which command to find flashbake if you are unsure.
 
 <pre>
 PATH=/usr/local/bin/
 </pre>
+
+flashbake may also have problems finding git.  As of version 0.24, it will report clearly if it cannot find git.  In that same version, there is also a new option, git_path:, which can be used to tell flashbake exactly where git can be located, if needed.
 
 h2. Usage
 
