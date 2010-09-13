@@ -2,4 +2,40 @@ flashbake is made available, as of version 0.21, under the terms of the "GPL v3 
 
 flashbake versions 0.20 and earlier were made available under a "CC-BY-NC-SA 3.0 US license":http://creativecommons.org/licenses/by-nc-sa/3.0/us/.  Creative Commons licenses are perpetual, hence the attachment to these earlier versions.  Later versions are presumably distinct works so eligible for the re-license from 0.21 onward.
 
-CC licenses are not "suitable":http://wiki.creativecommons.org/FAQ#Can_I_use_a_Creative_Commons_license_for_software.3F for software because they do not clearly distinguish between source and binary forms.  I did not realize this when using the same CC license I use for my text and audio works on the initial versions, hence the change to a public license specifically crafted for software as of version 0.21.
+CC licenses are not "suitable":!http://wiki.creativecommons.org/FAQ#Can_I_use_a_Creative_Commons_license_for_software.3F! for software because they do not clearly distinguish between source and binary forms.  I did not realize this when using the same CC license I use for my text and audio works on the initial versions, hence the change to a public license specifically crafted for software as of version 0.21.
+
+h2. feedparser license
+
+To satisfy the conditions of the feedparser license, I am reproducing its license block.
+
+Universal Feed Parser (feedparser.py), its testing harness (feedparsertest.py),
+and its unit tests (everything in the tests/ directory) are released under the
+following license:
+
+----- begin license block -----
+
+Copyright (c) 2002-2005, Mark Pilgrim
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice,
+  this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS 'AS IS'
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+----- end license block -----
