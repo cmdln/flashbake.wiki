@@ -22,6 +22,14 @@ PATH=/usr/local/bin/
 
 flashbake may also have problems finding git.  As of version 0.24, it will report clearly if it cannot find git.  In that same version, there is also a new option, git_path:, which can be used to tell flashbake exactly where git can be located, if needed.
 
+If cron fails, it will send an email to the root account on your local system by default.  This is not always terribly useful.  You can add an alternate address for it to email.  You must have a local mail transfer agent installed, like postfix or exim, for cron to be able to reach a remote address.  If you have such an MTA installed, you can add a line like:
+
+<pre>
+MAILTO=foo@noreply.org
+</pre>
+
+to your crontab and any failure messages will get sent to that address.
+
 h2. Usage
 
 If you run
