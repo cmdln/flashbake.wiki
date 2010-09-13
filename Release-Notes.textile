@@ -1,3 +1,9 @@
+h2. 0.25 - File plugins including one for Scrivener, location message plugin
+
+This release include a new protocol for file plugins.  A file plugin runs before the git automation can can programatically update the hot files list to better deal with types of projects, like OS X bundles, where the file list may be deterministic but unknown ahead of time.  Scrivener fits that bill very well and thanks to jpenney, flashbake now can support Scrivener projects with a new set of plugins.  See the Plugins page.
+
+The location message plugin is also finally ready to go.  It is not perfect in that it does require a network connection and relies on a database that may or may not be entirely accurate.  The weather plugin has been updated to use the output from the location plugin if available.  Also see the Plugins page for details.
+
 h2. 0.24 - fixes for OS X
 
 Under OS X, there were reports of problems with flashbake not finding git.  This problem was most noticeable while running under cron.  OS X 10.5 replaced cron with launchd and provides a pretty stripped down cron-like wrapper to run compatible crontabs but it doesn't setup the execution environment correctly.  Even if you add some env vars to the tab, it still was encountering problems.
