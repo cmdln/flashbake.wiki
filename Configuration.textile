@@ -1,0 +1,32 @@
+git by default has its own way of indicating what files to track for versioning. This requires perhaps more of an understanding of git than someone looking to use flashbake may want to delve into. flashbake's plugins, which are what generates the commit message regardless of how it is run and git is managed needs a configuration file of its own, anyway. It seemed like a good idea to use this for specifying hot files in a project directory in addition to providing that info.
+
+The control file must be right in the project directory and be named ".flashbake". If it is not found, flashbake will complain clearly about its absence. flashbake will also complain if the project directory is not a git repository.
+
+Here's a quick, annotated sample (yes, the .flashbake file format supports comments and blank lines):
+
+<pre>
+# this enables the feed plugin
+plugins:flashbake.plugins.feed
+# these three lines are used by the feed plugin, see the Plugins page for more info
+feed:http://www.mysite.com/feed
+author:Joe Random
+limit:3
+
+# right now, you need a local smtp server to send; this line is optional, omit it to disable email
+notice_to:joe@mysite.com
+# alternately, if you set up an ssh tunnel, you can set this and send through
+# the tunnel
+#smtp_port:5002
+
+# hot files, a future version will support wild cards
+todo.txt
+my_novel.txt
+extra/character_notes.txt
+extra/story_bible.txt
+</pre>
+
+The smtp support is for emailing a notice when there is a problem, either an error on a particular hot file or a hot file that doesn't exist, yet. If you do not want email notices, leave out the notice_to: line.  There is an optional notice_from: line if your local mail server needs a local sender address.  I will work on remote SMTP support for a future version, if I can get any testers.
+
+I am open to suggestions for other ways of notifying when there is an error or problem that needs manual attention.
+
+If a hot file exists but is not being tracked by git, yet, then flashbake will take care of the git details to have it start tracking that new file.  This will most commonly be the case when you add a file and first add it to .flashbake.  You can manually use "git add" if you are familiar with git but it is unnecessary.
