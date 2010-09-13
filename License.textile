@@ -2,7 +2,7 @@ flashbake is made available, as of version 0.21, under the terms of the "GPL v3 
 
 flashbake versions 0.20 and earlier were made available under a "CC-BY-NC-SA 3.0 US license":http://creativecommons.org/licenses/by-nc-sa/3.0/us/.  Creative Commons licenses are perpetual, hence the attachment to these earlier versions.  Later versions are presumably distinct works so eligible for the re-license from 0.21 onward.
 
-CC licenses are not "suitable":!http://wiki.creativecommons.org/FAQ#Can_I_use_a_Creative_Commons_license_for_software.3F! for software because they do not clearly distinguish between source and binary forms.  I did not realize this when using the same CC license I use for my text and audio works on the initial versions, hence the change to a public license specifically crafted for software as of version 0.21.
+CC licenses are not "suitable":"http://wiki.creativecommons.org/FAQ#Can_I_use_a_Creative_Commons_license_for_software.3F" for software because they do not clearly distinguish between source and binary forms.  I did not realize this when using the same CC license I use for my text and audio works on the initial versions, hence the change to a public license specifically crafted for software as of version 0.21.
 
 h2. feedparser license
 
