@@ -1,3 +1,7 @@
+h2. 0.26.1 - bug fixes
+
+Fix a breakage under Lucid Lynx where the upgrade to git was causing flashbake to miss new files it should otherwise be adding and committing.  Also fixed packaging so iTunes script was correctly included.
+
 h2. 0.26 - purge, location message plugin, iTunes plugin, notifications protocol, Growl plugin
 
 There is now a purge capability that can be manually invoked to remove any files deleted from the repository that are listed via a glob.  This is most useful when working with authoring software that adds, changes and removes files behind the scenes.  The Scrivener file plugin has been updated to use the purge function automatically, to clean out files Scrivener removes as the result of empty the application's internal trash or merging parts of a project.
