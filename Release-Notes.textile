@@ -1,3 +1,15 @@
+h2. 0.22.2
+
+2/27/2009 - Bug fix
+
+Clearer error when the user has not run "git init" in the project directory.  Also fixed a gaffe in setup.py so that setuptools now installs the dependencies.
+
+h2. 0.22.1
+
+2/27/2009 - Bug fix
+
+Fixed the unknown plugin error so it correctly tells you the value with which it had trouble.
+
 h2. 0.22
 
 2/26/2009 - Plugins
