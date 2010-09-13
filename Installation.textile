@@ -5,7 +5,7 @@ On apt-get or yum systems, you can install Python's easy_install system which co
 <pre>
 sudo apt-get install python-setuptools
 </pre>
-
+or
 <pre>
 sudo yum install python-setuptools
 </pre>
