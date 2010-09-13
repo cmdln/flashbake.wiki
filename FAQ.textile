@@ -1,1 +1,66 @@
 Ask me a question and I'll answer (also need to harvest from my own personal email).
+
+h2. "How do I prepare a directory for use with flashbake?":#1
+h2. "How do I see the history of a file?":#2
+h2. "Does git or flashbake work with non-test files?":#3
+
+h2(#1). How do I prepare a directory for use with flashbake?
+
+For the sake of example, let's say you have a directory called /home/joe/projects that contains files you want to control with flashbake and git.
+
+# Make sure you have followed the full installation instructions, including git itself, python-setuptools and flashbake.
+# Open your terminal program of choice.
+# <pre> joe/ $ cd /home/joe/projects</pre>
+# <pre> projects/ $ git init </pre>
+# You should see <pre>Reinitialized existing Git repository in /home/joe/projects/foo/.git/</pre>
+# <pre>vim .flashbake</pre>
+Feel free to use the editor of your choice in place of vim.
+# Write out the options and hot files per the Configuration page then save the file.
+
+That's it.  /home/joe/projects is now a git repository and should have a valid flashbake configuration.  You should now be able to run
+
+<pre>joe/ $ flashbake /home/joe/projects</pre>
+
+and you'll see it run.
+
+h2(#2). How do I see the history of a file?
+
+flashbake doesn't provide any additional tools (yet) for viewing the history git
+is tracking for you.  For the time being, you'll need one of the graphical tools
+listed at the "Git project":http://git-scm.com/tools or use 
+<pre>git help log</pre>
+to review changes from the command line.
+
+Based on personal experience, I can recommend qgit.  Although it is still a bit
+odd for a non-hacker to use, it does allow you to drill down to a file of
+interesting and move forward and backwards along its history.  My best advice at
+the moment is to experiment.
+
+h2(#3). Does git or flashbake work with non-test files?
+
+flashbake doesn't care what kinds of files you work with.
+
+git will work with files other than text files but things get a
+bit...complicated with non-test files.  The issue is that non-text, or binary,
+files cannot be easily compared to see what is different.
+
+This means that git cannot store just the differences as a file changes.  It
+will need to store the entire file every time that it changes.  It also means
+that the tools for viewing history that come with git won't be able to show you
+anything meaningful.  As far as git will be able to tell, the entire file will
+have changed.
+
+I appreciate this seems odd to someone unused to working with program source
+code.  Source code is almost universal just text.  Hackers are largely
+accustomed to thinking of that code in terms of its smaller parts.  Like
+thinking about a narrative equally as paragraphs and sentences as well as a
+whole.
+
+High on my list of priorities is to write a history viewer for non-hackers that
+provides a few more options for non-text files.  This will take quite a bit of
+time to develop, unless I get a volunteer, but from feedback I have been
+getting, seems like a necessary part for git and flashbake to be as usable as
+possible.
+
+Certainly if anyone knows of an easier to use git history tool or is working on
+one, let me know.
