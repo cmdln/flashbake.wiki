@@ -1,3 +1,9 @@
+h2. 0.24 - fixes for OS X
+
+Under OS X, there were reports of problems with flashbake not finding git.  This problem was most noticeable while running under cron.  OS X 10.5 replaced cron with launchd and provides a pretty stripped down cron-like wrapper to run compatible crontabs but it doesn't setup the execution environment correctly.  Even if you add some env vars to the tab, it still was encountering problems.
+
+This version changes the git calls to use Python's subprocess module which allows for better control of the execution environment.  This version also catches problems finding the git executable raising a clear error.  You may now also add the git_path: option to .flashbake to tell flashbake explicitly where to find git.
+
 h2. 0.23.3 - critical fix
 
 There was a serious regression in the new glob support that I completely missed.  The symptom was that flashbake would consider paths that were valid in 0.22 to be unknown.  Some attempted to fix this on their own by changing the hot files in .flashbake to full, absolute paths.  While this appeared to work, it interfered with the git commit, so flashbake would fail to commit without giving any sign of a problem.
