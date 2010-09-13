@@ -1,3 +1,13 @@
+h2. 0.23
+
+3/5/2009 - glob support, new plugins, bug fixes
+
+Simple globs are now supported.  ? matches any single character in a filename, * matches any number of characters.  [] can be used for sets of characters, like [0-9] will match all digits, zero through nine.  Glob support will break Python 2.4 compatibility, do not upgrade (yet) if you are using anything older than 2.5.  I'll release a patch for 2.4 and earlier "soon".
+
+Thanks to Ben Snider, there are now stock plugins for Twitter and Identica in the flashbake.plugins.microblog module.  There is also a new plugin specifically for Banshee, the music player, in flashbake.plugins.music.  I'll add other music players as I have time.  The Plugins page has been updated.
+
+garthrk also contributed some fixes, in particular for a nasty infinite loop problem on OS X.
+
 h2. 0.22.2
 
 2/27/2009 - Bug fix
