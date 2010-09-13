@@ -82,7 +82,8 @@ The Identica plugin pulls items from a single user's public Identi.ca feed. It r
 
 h2. flashbake.plugins.music:Banshee (as of 0.23)
 
-This plugin fetches the most recent tracks played by the Banshee music player.  It supports some optional properties in your .flashbake configuration file:
+This plugin fetches the most recent tracks played by the Banshee music player and writes out the track's title, artist and last time played.  It supports some optional properties in your .flashbake configuration file:
 
 * banshee_db:<path to alternate banshee.db> - by default the plugin looks for ~/.config/banshee-1/banshee.db but if you know your database file is somewhere else, this lets you specify it
 * banshee_limit:<limit> - by default, the plugin pulls the last three tracks played (this doesn't include the currently playing track), you can configure it to pull more
+* banshee_last_played_format:<format> - if ommitted, the last played time is output per the C locale, if specified use format symbols similar the the unix date command (%H for hour, %M for minute, etc.)
