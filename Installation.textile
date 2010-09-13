@@ -1,7 +1,19 @@
-As of version 0.20, flashbake has some external dependencies that will need to be installed.  You can use Python's easy_install to satisfy these dependencies.  You may need to install easy_install, first.  Under Linux, install the python-setup package.
+As of version 0.20, flashbake has some external dependencies that will need to be installed.
+
+On apt-get or yum systems, you can install Python's easy_install system which comes with the package "python-setuptools".
 
 <pre>
-easy_install enum
+sudo apt-get install python-setuptools
+</pre>
+
+<pre>
+sudo yum install python-setuptools
+</pre>
+
+Now you can use Python's easy_install to satisfy the "enum" dependency.
+
+<pre>
+sudo easy_install enum
 </pre>
 
 The scripts themselves make use of Python's nice installation capabilities.  To install download the tarball from the Download page, explode it, and run 
