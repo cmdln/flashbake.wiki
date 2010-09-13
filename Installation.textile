@@ -97,3 +97,7 @@ sudo python setup.py install
 in that exploded directory.
 
 You can also download the sources, either from the Head or one of the tags, and run the above line in the source project.  You can run flashbake from the source directory as "./bin/flashbake" but you must satisfy the external dependencies, first.
+
+h2. Next
+
+[[Configuration]] - How to configure a project directory
