@@ -1,6 +1,6 @@
 All of the documentation is now located here and maintained as a wiki so hopefully it can be collaboratively maintained.
 
-The current version is 0.23.3 and can be downloaded from the "Downloads":http://github.com/commandline/flashbake/downloads page.
+The current version is 0.24 and can be downloaded from the "Downloads":http://github.com/commandline/flashbake/downloads page.
 
 "Email me":mailto:cmdln@thecommandline.net if you have a question or problem that the documentation doesn't help resolve.  I am also looking for a good, free mailing list service to set up a way for users to discuss flashbake with me and some of the other hackers working on it.
 
