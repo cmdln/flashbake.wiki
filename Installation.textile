@@ -1,4 +1,16 @@
-As of version 0.20, flashbake has some external dependencies that will need to be installed.
+First, install git.
+
+<pre>
+sudo apt-get install git-core
+</pre>
+
+or
+
+<pre>
+sudo yum install git
+</pre>
+
+As of version 0.20, flashbake has some external, Python dependencies that will need to be installed.
 
 On apt-get or yum systems, you can install Python's easy_install system which comes with the package "python-setuptools".
 
