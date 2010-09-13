@@ -78,11 +78,3 @@ extra/story_bible.txt
 
 The smtp support is for emailing a notice when there is a problem, either an error on a particular hot file or a hot file that doesn't exist, yet. If you do not want email notices, enter a bogus address. The script will complain but will still work. I will work on gracefully disabling notices in a future version. I will also work on remote smtp auth if I get a willing guinea pi--er, tester.
 flashbake will automatically add hot files that exist to the git repository for you, the only command you need to run is "git init" in the project directory.
-
-h1. Release Notes
-
-0.19 (2/12/2009) - First public version, available as an installable Python project.  This version has been tested on Linux and OS X with Python 2.5.2.  Certain parts of it will not work on Windows.  If anyone is interested in a Windows compatible version, let me know and I'll see what I can do.  This version has no external dependencies other than git.  It does not use the git-python package though I am looking into that for a future release.
-Once installed, you can run "flashbake --help" for information on how to run it.  The project directory mentioned in the help must be a git repository and must have an additional .control file.  It should give clear feedback on errors when you are running it.
-Future Releases
-
-The next big feature for flashbake is support for plugins.  The four bits of information that make up the commit message (time zone, weather, uptime and rss items) are currently set up as stock plugins.  I am working on the validation logic for vetting third party plugins and deciding on how to locate them.  This would allow anyone who is comfortable hacking in Python to build their own plugins and to mix and match to generate their own customized, automated commit message.
