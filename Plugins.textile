@@ -41,7 +41,7 @@ h2. flashbake.plugins.timezone:TimeZone
 This plugin just adds the configured time zone on your computer to the commit message.  It tries a few things to determine the timezone.
 
 As of 0.22, the search for a TZ setting has been changed.
-# It will look for a line, "timezone_tz:" in the project's flashbake file or the user's .flashbake/config file and use that if present.
+# It will look for a line, "timezone:" in the project's flashbake file or the user's .flashbake/config file and use that if present.
 # It looks for an environment variable, TZ, which many Linux distros set.
 # If that is not set, it will look for a file, "/etc/timezone", and try to read it.  Other Linux distros will create and write this file.
 # If that fails, it will look for a symbolic link, "/etc/localtime", and parse the name of the file to which it points.  This is common on Macs.
