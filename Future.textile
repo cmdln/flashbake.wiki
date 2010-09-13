@@ -1,8 +1,8 @@
-* Add support for plugins that manipulate the list of hot files
-* Write a simplified GUI for reviewing history
-* Test and fix Windows support
-* Use Skyhookwireless for geolocation based on internet connection
-* Modularize the git code so other VCS could be supported
-* Build Gedit, vim plugins
-* Investigagte VCS commit hook scripts
-* Research a possible FUSE module
+* 0.24 - Add support for plugins that manipulate the list of hot files
+* 0.25 - Use Skyhookwireless for geolocation based on internet connection
+* 1.0 - Write a simplified GUI for reviewing history
+* pre-1.0 - Test and fix Windows support
+* 0.26 - Modularize the git code so other VCS could be supported
+* 1.0+ - Build Gedit, vim plugins
+* 1.0+ - Investiagte VCS commit hook scripts
+* 1.0+ - Research a possible FUSE module
