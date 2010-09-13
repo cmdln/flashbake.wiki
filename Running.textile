@@ -1,4 +1,4 @@
-The focus of flashbake is generating automatic commit messages so you don't have to provide any information when your changes are committed to git.  I will be exploring other ways of using this main capability of flashbake, such as as commit hooks to git itself or perhaps as part of an editor plugin.
+The focus of flashbake is generating automatic commit messages so you don't have to provide any information when your changes are committed to git.  I will be exploring other ways of using this main capability of flashbake, such as commit hooks to git itself or perhaps as part of an editor plugin.
 
 Right now, the simplest way to run flashbake is with a scheduler, like cron.  There is also a usage section that details running flashbake manually.
 
