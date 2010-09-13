@@ -1,3 +1,8 @@
+h2. 0.21
+2/23/2009 - Re-license
+
+See the License page for the reasoning.  The only thing that is different in this version is the license.  This is to help make it clearer which perpetual license applies to which versions.
+
 h2. 0.20
 
 2/21/2009 - Many fixes.
