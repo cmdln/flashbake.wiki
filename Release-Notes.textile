@@ -1,3 +1,11 @@
+h2. 0.26.3 - bug fix
+
+Applied a patch to address compatibility issue with Python 2.4.
+
+h2. 0.26.2 - documentation fixes
+
+Addressed some omissions in license coverage and docs to better meet package requirements for inclusion in Debian.
+
 h2. 0.26.1 - bug fixes
 
 Fix a breakage under Lucid Lynx where the upgrade to git was causing flashbake to miss new files it should otherwise be adding and committing.  Also fixed packaging so iTunes script was correctly included.
