@@ -52,9 +52,15 @@ If all of these fail, then it will write a line to that effect in the commit mes
 
 h2. flashbake.plugins.weather:Weather
 
-As of 0.22, this plugin will first use a "weather_city:" option if in the user's config or the project's config.
+As of 0.22, this plugin will first use a "weather_city:" option if the setting is in the user's .flashbake config file or the project's config.
 
-If there is no "weather_city:" this plugin uses the same logic as the timezone plugin to get a timezone value.  It then parses that as the most common timezone names follow the form of "Continent/City_name".  It will parse out the city and fix it to drop out the underscore, if there is one.  It then calls an undocumented Google API to get weather data as an XML file which it parses to construct a nice, readable line for the commit message.
+If there is no "weather_city:" this plugin uses the same logic as the timezone plugin to get a timezone value.  It then parses that as the most common timezone names follow the form of "Continent/City_name".  It will parse out the city and fix it to drop out the underscore, if there is one.  It then calls the Open Weather Map API to get weather data as an XML file which it parses to construct a nice, readable line for the commit message.
+
+As of October 2015, Open Weather Map requires an API key to access its data, which means you'll need to sign up for a free Open Weather Map account if you want to use this plugin. To get started, go to the "Open Weather Map sign-up page":https://home.openweathermap.org/users/sign_up. 
+
+Once that's done, go to "home.weathermap.org":https://home.openweathermap.org and click the _API keys_ tab and generate an API key. Copy the key and then drop it in your flashbake config file like so: @weather_appid:[paste key here]@.
+
+The Open Weather Map API allows just one call every 10 minutes per API key.
 
 h2. flashbake.plugins.uptime:Uptime
 
