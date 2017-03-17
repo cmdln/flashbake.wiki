@@ -81,7 +81,7 @@ As of 0.22, if you use the feed plugin, feed_url must be specified.
 
 h2. flashbake.plugins.microblog:Twitter (as of 0.23)
 
-*_The Twitter functionality of this script no longer works due to API changes by Twitter._*
+*_As of 2017 the Twitter functionality of this script no longer works due to API changes by Twitter._*
 
 The Twitter plugin pulls items from a single user's public Twitter feed. It requires some addition lines in your .flashbake configuration file:
 
@@ -95,7 +95,7 @@ The Identica plugin pulls items from a single user's public Identi.ca feed. It r
 * identica_user:<userid> - where <userid> is the Identi.ca user's ID as seen in @replies 
 * identica_limit:<number of items> - (optional) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
 
-h2. flashbake.plugins.lastfm:LastFM (as of 0.23)
+h2. flashbake.plugins.lastfm:LastFM (as of 0.27)
 
 The LastFM plugin is an easy way to add what you've recently listened to on Spotify and other services to your flashbake commits. It requires several lines in your .flashbake configuration file:
 
