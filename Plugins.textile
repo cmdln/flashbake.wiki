@@ -10,6 +10,7 @@ There are many stock plugins:
 * flashbake.plugins.growl:Growl
 * flashbake.plugins.microblog:Twitter
 * flashbake.plugins.microblog:Identica
+* flashbake.plugins.lastfm:LastFM
 * flashbake.plugins.music:Banshee
 * flashbake.plugins.music:iTunes
 * flashbake.plugins.location:Location
@@ -80,6 +81,8 @@ As of 0.22, if you use the feed plugin, feed_url must be specified.
 
 h2. flashbake.plugins.microblog:Twitter (as of 0.23)
 
+*_The Twitter functionality of this script no longer works due to API changes by Twitter._*
+
 The Twitter plugin pulls items from a single user's public Twitter feed. It requires some addition lines in your .flashbake configuration file:
 
 * twitter_user:<userid> - where <userid> is the Twitter user's ID as seen in @replies 
@@ -91,6 +94,21 @@ The Identica plugin pulls items from a single user's public Identi.ca feed. It r
 
 * identica_user:<userid> - where <userid> is the Identi.ca user's ID as seen in @replies 
 * identica_limit:<number of items> - (optional) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
+
+h2. flashbake.plugins.lastfm:LastFM (as of 0.23)
+
+The LastFM plugin is an easy way to add what you've recently listened to on Spotify and other services to your flashbake commits. It requires several lines in your .flashbake configuration file:
+
+* lastfm_user_name:[your LastFM username goes here]
+* lastfm_api_key:[insert your API key here]
+
+You can also use the optional song limit preference. If you don't specify this option your last five songs will be retrieved:
+
+* lastfm_limit:[specify your limit using 1-5]
+
+h3. Getting a LastFM API Key
+
+To obtain an API key, sign-in to "LastFM":https://last.fm, and then go to the "Create API account":https://www.last.fm/api/account/create page. Name the application _flashbake_, add a short description of your choosing, leave _Callback URL_ blank, and use "https://github.com/commandline/flashbake" as the application's homepage. Click _Submit_ and then copy the API key on the next page. Now paste it into your .flashbake file as specified above.
 
 h2. flashbake.plugins.music:Banshee (as of 0.23)
 
