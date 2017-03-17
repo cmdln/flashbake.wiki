@@ -104,7 +104,7 @@ The LastFM plugin is an easy way to add what you've recently listened to on Spot
 
 You can also use the optional song limit preference. If you don't specify this option your last five songs will be retrieved:
 
-* lastfm_limit:[specify your limit using 1-5]
+* lastfm_limit:[specify your song limit]
 
 h3. Getting a LastFM API Key
 
