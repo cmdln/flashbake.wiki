@@ -5,7 +5,7 @@ h3. Linux
 Use either
 
 <pre>
-sudo apt-get install git-core
+sudo apt-get install git
 </pre>
 
 or
