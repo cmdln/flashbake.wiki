@@ -61,7 +61,7 @@ As of October 2015, Open Weather Map requires an API key to access its data, whi
 
 Once that's done, go to "home.weathermap.org":https://home.openweathermap.org and click the _API keys_ tab and generate an API key. Copy the key and then drop it in your flashbake config file like so: @weather_appid:[paste key here]@.
 
-The Open Weather Map API allows just one call every 10 minutes per API key.
+The Open Weather Map API allows up to 60 calls per minute per API key.
 
 h2. flashbake.plugins.uptime:Uptime
 
