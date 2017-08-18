@@ -7,9 +7,9 @@ There are many stock plugins:
 * flashbake.plugins.weather:Weather
 * flashbake.plugins.uptime:UpTime
 * flashbake.plugins.feed:Feed
+* flashbake.plugins.twitter:Twitter
 * flashbake.plugins.growl:Growl
-* flashbake.plugins.microblog:Twitter
-* flashbake.plugins.microblog:Identica
+* flashbake.plugins.identica:Identica
 * flashbake.plugins.lastfm:LastFM
 * flashbake.plugins.music:Banshee
 * flashbake.plugins.music:iTunes
@@ -17,6 +17,7 @@ There are many stock plugins:
 * flashbake.plugins.scrivener:ScrivenerFile
 * flashbake.plugins.scrivener:ScrivenerWordcountFile
 * flashbake.plugins.scrivener:ScrivenerWordcountMessage
+
 
 These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
 
@@ -79,14 +80,51 @@ As of 0.22 these have been renamed.
 
 As of 0.22, if you use the feed plugin, feed_url must be specified.
 
-h2. flashbake.plugins.microblog:Twitter (as of 0.23)
+h2. flashbake.plugins.twitter:Twitter (as of 0.27)
 
-*_As of 2017 the Twitter functionality of this script no longer works due to API changes by Twitter._*
+The Twitter plugin pulls items from a single user's public Twitter feed. It requires the installation of some additional Python tools, a Twitter developer account (it's free), and some additional lines in your @.flashbake@ configuration file. These instructions will walk you through the entire process.
 
-The Twitter plugin pulls items from a single user's public Twitter feed. It requires some addition lines in your .flashbake configuration file:
+The Twitter plugin requires the use of the Tweepy python library, which interacts with the Twitter API for us. Before you can install Tweepy, however, you need PIP--a tool for installing other Python tools.
 
-* twitter_user:<userid> - where <userid> is the Twitter user's ID as seen in @replies 
-* twitter_limit:<number of items> - (optional) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
+To install PIP in Ubuntu Linux do the following (pulled from "SaltyCrane":https://www.saltycrane.com/blog/2010/02/how-install-pip-ubuntu/ for Ubuntu 10.10 and up:
+
+@sudo apt-get install python-pip python-dev build-essential@
+@sudo pip install --upgrade pip@
+@sudo pip install --upgrade virtualenv@
+
+If you have an earlier version of Linux refer to the SaltyCrane link above. For Mac OSX refer to this article on "softwaretester.info":http://softwaretester.info/install-and-upgrade-pip-on-mac-os-x/.
+
+To install Tweepy do the following from the Bash command line:
+
+@python -m pip install tweepy@
+
+Now that all the extra tools are installed it's on to getting our Twitter credentials. Go to "apps.twitter.com":https://apps.twitter.com/, sign-in with your Twitter account, and click _Create New App_.
+
+Give your new app a _Name_ such as "flashbake-[your twitter username]" 
+
+For _Description_ use something like "an app that adds contextual information to your git commits." 
+
+Then for the _Website_ entry use "https://github.com/commandline/flashbake":https://github.com/commandline/flashbake/. 
+
+Leave the _Callback URL_ section blank.
+
+Click the check box to agree to Twitter's terms and click _Create your Twitter application_. 
+
+Now we need four items from your newly created Twitter app: Consumer Key, Consumer Secret, Access Token, and Access Token Secret. 
+
+Click on the _Keys and Access Tokens_ tab at the top of the page for your new application. At the top of this tab you'll see that you already have a consumer key and secret. To create your access token and secret scroll down to the bottom and click _Create my Access Token_. 
+
+Now it's just a matter of plugging everything into your @.flashbake@ file. Here's how the entire Twitter section should look:
+
+* plugins:flashbake.plugins.twitter:Twitter
+* twitter_consumer_key: XXXXXXXXXXXXXXXXXXX
+* twitter_consumer_secret: XXXXXXXXXXXXXXXX
+* twitter_access_key: XXXXXXXXXXXXXXXXXXXXX
+* twitter_access_secret: XXXXXXXXXXXXXXXXXX
+* twitter_username: [your twitter username]
+* twitter_tweet_limit: [the number of recent tweets you want to add to your commit.]
+
+_Warning:_ Do not lose control of your access key and secret since it would give a malicious actor direct access to your account. To avoid this **do not** include your @.flashbake@ file in a public GitHub repository or any other site where your repo could be made public. To be on the safe side use "@.gitignore@":https://git-scm.com/docs/gitignore to ensure your flashbake config file doesn't end up where it shouldn't. If you do lose control of your access key and secret, delete your Twitter app immediately and start over.
 
 h2. flashbake.plugins.microblog:Identica (as of 0.23)
 
