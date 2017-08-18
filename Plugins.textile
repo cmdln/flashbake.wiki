@@ -84,9 +84,9 @@ h2. flashbake.plugins.twitter:Twitter (as of 0.27)
 
 The Twitter plugin pulls items from a single user's public Twitter feed. It requires the installation of some additional Python tools, a Twitter developer account (it's free), and some additional lines in your @.flashbake@ configuration file. These instructions will walk you through the entire process.
 
-The Twitter plugin requires the use of the Tweepy python library, which interacts with the Twitter API for us. Before you can install Tweepy, however, you need PIP--a tool for installing other Python tools.
+The Twitter plugin requires the use of the Tweepy Python library, which interacts with the Twitter API for us. Before you can install Tweepy, however, you need PIP--a tool for installing other Python tools.
 
-To install PIP in Ubuntu Linux do the following (pulled from "SaltyCrane":https://www.saltycrane.com/blog/2010/02/how-install-pip-ubuntu/ for Ubuntu 10.10 and up:
+To install PIP in Ubuntu Linux do the following (pulled from "SaltyCrane":https://www.saltycrane.com/blog/2010/02/how-install-pip-ubuntu/ for Ubuntu 10.10 and up):
 
 @sudo apt-get install python-pip python-dev build-essential@
 @sudo pip install --upgrade pip@
