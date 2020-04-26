@@ -224,9 +224,9 @@ Configuration of this plugin is optional.  If totally omitted, then the user mus
 
 h2. flashbake.plugins.timestamp:Timestamp
 
-This plugin prints the time in your commit message using local or UTC time and a 12- or 24-hour clock. It requires two additions to your flashbake configuration:
+This plugin prints the time in your commit message using local or UTC time, and a 12- or 24-hour clock. It requires two additions to your flashbake configuration:
 
 `timestamp_time_format:`
 `timestamp_time_hours:`
 
-Time format must be set to UTC (case insensitive) or local. Time hours must be set to 12 or 24.
+Time format must be set to UTC or local. Time hours must be set to 12 or 24.
