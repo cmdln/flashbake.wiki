@@ -64,6 +64,8 @@ Once that's done, go to "home.weathermap.org":https://home.openweathermap.org an
 
 The Open Weather Map API allows up to 60 calls per minute per API key.
 
+The weather plugin displays the temperature in Fahrenheit by default. For Celsius add @weather_units: metric@ to your flashbake config.
+
 h2. flashbake.plugins.uptime:Uptime
 
 This plugin read the file, "/proc/uptime", and parses its contents to generate a human readable amount of time that your computer has been up and running.  This plugin will only work on Linux.
