@@ -20,7 +20,7 @@ There are many stock plugins:
 * flashbake.plugins.scrivener:ScrivenerWordcountMessage
 
 
-These are enabled by adding the a "plugins:" line or lines to your .flashbake file.
+These are enabled by adding a "plugins:" line or lines to your .flashbake file.
 
 Your <tt>plugins:</tt> entries might look like this:
 
