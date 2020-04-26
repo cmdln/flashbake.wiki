@@ -5,6 +5,7 @@ There are many stock plugins:
 
 * flashbake.plugins.timezone:TimeZone
 * flashbake.plugins.weather:Weather
+* flashbake.plugins.timestamp:Timestamp
 * flashbake.plugins.uptime:UpTime
 * flashbake.plugins.feed:Feed
 * flashbake.plugins.twitter:Twitter
@@ -220,3 +221,12 @@ Configuration of this plugin is optional.  If totally omitted, then the user mus
 * growl_password: it is recommended that you use a password when enabling remote notices with Growl, use this property to supply that password for a remote host
 * growl_growlnotify: specify the path to the growlnotify program
 * growl_title_prefix: specify a prefix to the title field in the Growl notices, defaults to "fb"
+
+h2. flashbake.plugins.timestamp:Timestamp
+
+This plugin prints the time in your commit message using local or UTC time and a 12- or 24-hour clock. It requires two additions to your flashbake configuration:
+
+`timestamp_time_format:`
+`timestamp_time_hours:`
+
+Time format must be set to UTC (case insensitive) or local. Time hours must be set to 12 or 24.
