@@ -70,7 +70,7 @@ h2. Dependencies
 
 As of version 0.22.2, flashbake uses the setuptools in its setup.py script so the normal installation should automatically take care the modules on which flashbake now relies.  The setuptools module itself still needs to be installed, as below, manually before installing flashbake itself.
 
-h3. Linux
+h3. Linux (including WSL on Windows 10 and Crostini on Chromebooks)
 
 On apt-get or yum systems, you can install Python's setuptools module which comes with the package "python-setuptools".
 
@@ -82,6 +82,17 @@ or
 sudo yum install python-setuptools
 </pre>
 
+If you are using the Python 3-compatible version of flashbake (coming soon) then you need to install a different version of setuptools:
+
+<pre>
+sudo apt-get install python3-setuptools
+</pre>
+or
+<pre>
+sudo yum install python3-setuptools
+</pre>
+
+
 h3. OS X
 
 The Python that comes bundled with OS X already has the setuptools module.  I would recommend against using the MacPorts python packages at this time.  The py-setuptools port doesn't appear to be up to date.
@@ -92,6 +103,12 @@ The scripts themselves make use of Python's nice installation capabilities.  To 
 
 <pre>
 sudo python setup.py install
+</pre>
+
+or for Python 3-compatible versions of flashbake:
+
+<pre>
+sudo python3 setup.py install
 </pre>
 
 in that exploded directory.
