@@ -14,7 +14,7 @@ or
 sudo yum install git
 </pre>
 
-h3. OS X
+h3. macOS
 
 I highly recommend "MacPorts":http://macports.org.  Download the binary installer appropriate for the version of Mac OS X you are running and following their "installation instructions":http://www.macports.org/install.php.  Usually that consists of saving a .dmg file, opening it, and opening up the .pkg file which kicks of the standard installer tool.
 
@@ -26,7 +26,7 @@ sudo port install flashbake
 
 Installing via MacPorts also takes care of all of the dependencies, you only need to install the flashbake port itself; that's it!
 
-I have received one report of problems installing the port, as of September 18th.  If the install breaks consistent with errors like the following:
+If the install breaks consistent with errors like the following:
 
 <pre>
 > your-mac:~ you$ sudo port install flashbake
@@ -66,9 +66,17 @@ your-mac:~ you$ sudo port install py26-setuptools
 
 At this point, try to install flashbake again, it should complete.
 
+h4. Manual install on macOS
+
+If you'd like to install Flashbake manually, then you'll first need to install Git and Python 3 if you don't already have them. You can do this by installing Homebrew, a package manager that behaves similarly to tools like Apt and Yum on Linux. To install Homebrew [follow the instructions on the project's homepage](https://brew.sh/).
+
+Once Homebrew is ready installing Git is as simple as `brew install git`.
+
+Installing Python 3 is a little more involved. First install with `brew install python3`. Next you have to install pip, which is like a package manager for Python itself. Do this with `brew postinstall python3`. Then link the newly installed version of Python 3 with the `python3` command. Let's say you just installed Python 3.9, then the commands would be `brew link python@3.9'.
+
 h2. Dependencies
 
-As of version 0.22.2, flashbake uses the setuptools in its setup.py script so the normal installation should automatically take care the modules on which flashbake now relies.  The setuptools module itself still needs to be installed, as below, manually before installing flashbake itself.
+As of version 0.22.2, flashbake uses the setuptools in its setup.py script so the normal installation should automatically take care of the modules on which flashbake now relies.  The setuptools module itself still needs to be installed, as below, manually before installing flashbake itself.
 
 h3. Linux (including WSL on Windows 10 and Crostini on Chromebooks)
 
@@ -93,9 +101,14 @@ sudo yum install python3-setuptools
 </pre>
 
 
-h3. OS X
+h3. macOS
 
-The Python that comes bundled with OS X already has the setuptools module.  I would recommend against using the MacPorts python packages at this time.  The py-setuptools port doesn't appear to be up to date.
+Homebrew installs setuptools as part of its Python 3 install, but you can upgrade with the following command: `sudo python3 -m pip install --upgrade setuptools`. 
+
+At this writing, newer Macs may have a problem installing some of Flashbake's dependencies automatically. The easier solution is just to install them before trying to install Flashbake. You can install the two problematic dependencies like so:
+
+`sudo python3 -m pip install enum34`
+`sudo python3 -m pip install feedparser`
 
 h2. Install
 
