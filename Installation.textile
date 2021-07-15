@@ -72,7 +72,19 @@ If you'd like to install Flashbake manually, then you'll first need to install G
 
 Once Homebrew is ready installing Git is as simple as @brew install git@.
 
-Installing Python 3 is a little more involved. First install with @brew install python3@. Next you have to install pip, which is like a package manager for Python itself. Do this with @brew postinstall python3@. Then link the newly installed version of Python 3 with the @python3@ command. Let's say you just installed Python 3.9, then the commands would be @brew link python@3.9@.
+Installing Python 3 is a little more involved. First install with 
+<pre>
+brew install python3
+</pre>
+
+Next you have to install pip, which is like a package manager for Python itself. Do this with 
+<pre>
+brew postinstall python3
+</pre>
+Then link the newly installed version of Python 3 with the @python3@ command. Let's say you just installed Python 3.9, then the commands would be 
+<pre>
+brew link python@3.9
+</pre>
 
 h2. Dependencies
 
