@@ -68,11 +68,11 @@ At this point, try to install flashbake again, it should complete.
 
 h4. Manual install on macOS
 
-If you'd like to install Flashbake manually, then you'll first need to install Git and Python 3 if you don't already have them. You can do this by installing Homebrew, a package manager that behaves similarly to tools like Apt and Yum on Linux. To install Homebrew [follow the instructions on the project's homepage](https://brew.sh/).
+If you'd like to install Flashbake manually, then you'll first need to install Git and Python 3 if you don't already have them. You can do this by installing Homebrew, a package manager that behaves similarly to tools like Apt and Yum on Linux. To install Homebrew "follow the instructions on the project's homepage":https://brew.sh/.
 
-Once Homebrew is ready installing Git is as simple as `brew install git`.
+Once Homebrew is ready installing Git is as simple as @brew install git@.
 
-Installing Python 3 is a little more involved. First install with `brew install python3`. Next you have to install pip, which is like a package manager for Python itself. Do this with `brew postinstall python3`. Then link the newly installed version of Python 3 with the `python3` command. Let's say you just installed Python 3.9, then the commands would be `brew link python@3.9'.
+Installing Python 3 is a little more involved. First install with @brew install python3@. Next you have to install pip, which is like a package manager for Python itself. Do this with @brew postinstall python3@. Then link the newly installed version of Python 3 with the @python3@ command. Let's say you just installed Python 3.9, then the commands would be @brew link python@3.9@.
 
 h2. Dependencies
 
@@ -103,12 +103,16 @@ sudo yum install python3-setuptools
 
 h3. macOS
 
-Homebrew installs setuptools as part of its Python 3 install, but you can upgrade with the following command: `sudo python3 -m pip install --upgrade setuptools`. 
+Homebrew installs setuptools as part of its Python 3 install, but you can upgrade with the following command: 
+<pre>
+sudo python3 -m pip install --upgrade setuptools`
+</pre>
 
 At this writing, newer Macs may have a problem installing some of Flashbake's dependencies automatically. The easier solution is just to install them before trying to install Flashbake. You can install the two problematic dependencies like so:
-
-`sudo python3 -m pip install enum34`
-`sudo python3 -m pip install feedparser`
+<pre>
+sudo python3 -m pip install enum34
+sudo python3 -m pip install feedparser
+</pre>
 
 h2. Install
 
