@@ -15,4 +15,4 @@ and working directly on the project:
 I want to give a special thanks to Jonathan Coulton, Brad Turcotte and Beatnik
 Turtle for freely offering their songs for download.  Being able to grab a
 handful of tracks and import them into Banshee let me build that plugin very
-quickly, whislt listening to their awesome tunes to boot.
+quickly, whilst listening to their awesome tunes to boot.
