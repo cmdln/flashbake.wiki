@@ -129,12 +129,6 @@ Now it's just a matter of plugging everything into your @.flashbake@ file. Here'
 
 _Warning:_ Do not lose control of your access key and secret since it would give a malicious actor direct access to your account. To avoid this **do not** include your @.flashbake@ file in a public GitHub repository or any other site where your repo could be made public. To be on the safe side use "@.gitignore@":https://git-scm.com/docs/gitignore to ensure your flashbake config file doesn't end up where it shouldn't. If you do lose control of your access key and secret, delete your Twitter app immediately and start over.
 
-h2. flashbake.plugins.microblog:Identica (as of 0.23)
-
-The Identica plugin pulls items from a single user's public Identi.ca feed. It requires some addition lines in your .flashbake configuration file:
-
-* identica_user:<userid> - where <userid> is the Identi.ca user's ID as seen in @replies 
-* identica_limit:<number of items> - (optional) where <number of items> is the maximum number of items to pull from the feed, default is 5 if unset.
 
 h2. flashbake.plugins.lastfm:LastFM (as of 0.27)
 
@@ -153,11 +147,19 @@ To obtain an API key, sign-in to "LastFM":https://last.fm, and then go to the "C
 
 h2. flashbake.plugins.music:Banshee (as of 0.23)
 
+*As of the Python 3 version Flashbake no longer supports this plugin. Banshee is no longer the default music player on Ubuntu. A Rhythmbox plugin is available instead.*
+
 This plugin fetches the most recent tracks played by the Banshee music player and writes out the track's title, artist and last time played.  It supports some optional properties in your .flashbake configuration file:
 
 * banshee_db:<path to alternate banshee.db> - by default the plugin looks for ~/.config/banshee-1/banshee.db but if you know your database file is somewhere else, this lets you specify it
 * banshee_limit:<limit> - by default, the plugin pulls the last three tracks played (this doesn't include the currently playing track), you can configure it to pull more
 * banshee_last_played_format:<format> - if ommitted, the last played time is output per the C locale, if specified use format symbols similar the the unix date command (%H for hour, %M for minute, etc.)
+
+h2. flashbake.plugins.music:Rhythmbox (as of 0.30)
+
+This plugin fetches any tracks played in the last 10 minutes. The plugin does this by scanning Rhythmbox's XML database. If you don't see a song you expect in the commit message it's likely due to Rhythmbox not updating its database in time for the commit.
+
+There are currently no configuration options for this plugin.
 
 h2. flashbake.plugins.location:Location (as of 0.25)
 
@@ -209,9 +211,17 @@ Wordcount: MyDocument.scriv
    - Notes                     2327
    - All                      62775
 
-h2. flashbake.plugins.music:iTunes (as of 0.26)
+h2. flashbake.plugins.itunes:iTunes (as of 0.30)
 
-There is no configuration for this plugin.  If iTunes is open and playing a track, the plugin will add a line with that info to the commit message.  Otherwise, it will indicate that iTunes is not open.
+There are no configuration options for this plugin; however, for the plugin to work you must copy the @current_track_itunes.scpt@ and place it in the root of your Documents folder. This was the easiest way to handle macOS file permissions and ensure the plugin works.
+
+If iTunes is open and playing a track, the plugin will add a line with that info to the commit message.  Otherwise, it will indicate that iTunes is not open.
+
+h2. flashbake.plugins.music:Music (as of 0.30)
+There are no configuration options for this plugin; however, for the plugin to work you must copy the @current_track.scpt@ and place it in the root of your Documents folder. This was the easiest way to handle macOS file permissions and ensure the plugin works. 
+
+If Music is open and playing a track, the plugin will add a line with that info to the commit message.  Otherwise, it will indicate that Music is not open.
+
 
 h2. flashbake.plugins.growl:Growl (as of 0.26)
 
