@@ -32,6 +32,12 @@ to your crontab and any failure messages will get sent to that address.
 
 h2. Usage
 
+To run Flashbake manually you'd do
+
+<pre>
+flashbake ~/my_novel
+</pre>
+
 If you run
 
 <pre>
