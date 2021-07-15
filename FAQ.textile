@@ -63,7 +63,7 @@ time to develop, unless I get a volunteer, but from feedback I have been
 getting, seems like a necessary part for git and flashbake to be as usable as
 possible.
 
-Certainly if anyone knows of an easier to use git history tool or is working on
+Certainly if anyone knows of an easier way to use git history tool or is working on
 one, let me know.
 
 h2(#4). Do I have to work with each project directory individually?
