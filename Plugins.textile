@@ -13,7 +13,9 @@ There are many stock plugins:
 * flashbake.plugins.identica:Identica
 * flashbake.plugins.lastfm:LastFM
 * flashbake.plugins.music:Banshee
-* flashbake.plugins.music:iTunes
+* flashbake.plugins.itunes:iTunes
+* flashbake.plugins.music:Music
+* flashbake.plugins.music:Rhythmbox
 * flashbake.plugins.location:Location
 * flashbake.plugins.scrivener:ScrivenerFile
 * flashbake.plugins.scrivener:ScrivenerWordcountFile
@@ -145,9 +147,9 @@ h3. Getting a LastFM API Key
 
 To obtain an API key, sign-in to "LastFM":https://last.fm, and then go to the "Create API account":https://www.last.fm/api/account/create page. Name the application _flashbake_, add a short description of your choosing, leave _Callback URL_ blank, and use "https://github.com/commandline/flashbake" as the application's homepage. Click _Submit_ and then copy the API key on the next page. Now paste it into your .flashbake file as specified above.
 
-h2. flashbake.plugins.music:Banshee (as of 0.23)
+h2. flashbake.plugins.music:Banshee (as of 0.30)
 
-*As of the Python 3 version Flashbake no longer supports this plugin. Banshee is no longer the default music player on Ubuntu. A Rhythmbox plugin is available instead.*
+*Flashbake 0.30 and up does not support this plugin as Banshee is no longer the default music player on Ubuntu. A Rhythmbox plugin is available instead.*
 
 This plugin fetches the most recent tracks played by the Banshee music player and writes out the track's title, artist and last time played.  It supports some optional properties in your .flashbake configuration file:
 
@@ -166,6 +168,8 @@ h2. flashbake.plugins.location:Location (as of 0.25)
 This plugin doesn't require any additional options but it does require a network connection.  Accuracy of the plugin is limited by the free database it uses to convert your network address into a location.
 
 h2. flashbake.plugins.scrivener:Scrivener(File,WordcountFile,WordcountMessage)
+
+*This plugin is currently not available for version 0.30 and up. The plugin is being reworked and will return to Flashbake.*
 
 h3. Scrivener Preferences
 
