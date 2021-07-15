@@ -1,7 +1,7 @@
 As of version 0.20, all of the parts of the commit message flashbake generates come from plugins.
 As of version 0.22, the names of the stock plugins changed.  This reflects the shift to implementing them as classes rather than modules.
 
-There are many stock plugins:
+There are many stock plugins. This list reflects available plugins for version 0.30 and up.
 
 * flashbake.plugins.timezone:TimeZone
 * flashbake.plugins.weather:Weather
