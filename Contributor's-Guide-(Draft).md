@@ -28,10 +28,12 @@ To sum up: Do small changes, test them, and once they work commit the changes to
 
 ## Expectations before submitting a pull request
 
-If you've followed the guide above then by the end of the process you should know that your code works. Before you submit a pull request, please do one final test with all changes committed to be absolutely sure your code works. 
+If you've followed the guide above then by the end of the process you should know that your code works. Before you submit a pull request, please do one final test with all changes committed to be absolutely sure it works as expected. 
 
 Once you've submitted your pull request don't be surprised (or offended) if one of the maintainers asks you if you've tested your changes. We always want to be sure before moving on to the next step. 
 
-After a pull request is submitted, one of the maintainers will test your code again, and even if it works they may ask for changes for reasons of style, code readability, and so on.  
+After a pull request is submitted, one of the maintainers will test your code again, and even if it works they may ask for changes for reasons of style, code readability, and so on. 
+
+Once everything is sorted out and your pull request has been approved it will be merged into master. This may take a few days after approval so please be patient.  
 
 
