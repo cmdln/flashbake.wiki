@@ -2,7 +2,7 @@
 
 The Flashbake project welcomes contributors of varying skill sets to help out. We need coders, writers, power  users, and anyone else who sees an opportunity to pitch in. Beyond code there is always work to be done on developing our documentation, and we're also looking for power users who can help us test new releases.
 
-New contributors should start by checking out our [open Issues](https://github.com/cmdln/flashbake/issues). If there's nothing there that feels like a good fit then contact us and tell us a little bit about yourself, and how you'd like to help. 
+New contributors should start by checking out our [open Issues](https://github.com/cmdln/flashbake/issues). If there's nothing there that feels like a good fit then contact us, tell us a little bit about yourself, and how you'd like to help. 
 
 Before starting to work on an issue please get in touch with the maintainers to have the issue assigned to you. The easiest way to do that is to write a comment on the issue you're interested in. Similarly, if you have an idea for a new feature that is not a plugin then please discuss your idea with the maintainers by opening an issue. 
 
