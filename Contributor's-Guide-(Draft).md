@@ -42,19 +42,29 @@ Once everything is sorted out and your pull request has been approved it will be
 
 The best way to understand Flashbake's coding style is to look at existing code. If you're writing a new plugin then consult other plugins to see the style they use, as well as to learn the mandatory calls and functions that every plugin needs.
 
-In general, we'd like you to follow the Python Software Foundation's [PEP 8](https://www.python.org/dev/peps/pep-0008/) and [PEP 257](https://www.python.org/dev/peps/pep-0257/) guidelines. Our goal is to be line with the dictum that "[code is read much more often than it is written](https://www.python.org/dev/peps/pep-0008/#a-foolish-consistency-is-the-hobgoblin-of-little-minds)" so make your code readable with descriptive class and function names, and a good amount of comments to guide future developers (including you). Speaking of which, if you're a commenting wizard there is a lot of code in this project that needs more comments.
+In general, we'd like you to follow the Python Software Foundation's [PEP 8](https://www.python.org/dev/peps/pep-0008/) and [PEP 257](https://www.python.org/dev/peps/pep-0257/) guidelines. Our goal is to be line with the dictum that "[code is read much more often than it is written](https://www.python.org/dev/peps/pep-0008/#a-foolish-consistency-is-the-hobgoblin-of-little-minds)" so make your code readable with descriptive class and function names, and a good amount of comments to guide future developers (including you). Speaking of which, if you're a commenting wizard there is older code in this project that could do with more comments.
 
 ## Common Issues
 
 Sometimes you can hit a wall before you even get started if Flashbake refuses to work correctly. The first thing to check is your version of Python. Flashbake is built to work with Python 3 and current builds are not compatible with Python 2 so be sure you're installing Flashbake with the latest and greatest versions of Python.
 
-Also be sure that you have `python3-setuptools` installed, as well as the  dependencies listed in our `setup.py` file. These days `setuptools` should be packaged with Python 3 by default, and Flashbake should install its dependencies automatically. Nevertheless, occasional hiccups do happen so start  by making you have all the prerequisites--including Git. 
+Also be sure that you have `python3-setuptools` installed, as well as the  dependencies listed in our `setup.py` file. These days `setuptools` should be packaged with Python 3 by default, and Flashbake should install its dependencies automatically. Nevertheless, occasional hiccups do happen so make sure you have all the prerequisites--including Git. 
 
 Next be sure you're running Flashbake correctly by pointing to the directory/folder you want to run it in. This goes for manual runs, as well as cron jobs. A properly formatted Flashbake command should look like `flashbake ~/Documents/flashbake_test/` or if you're already in the test directory then `flashbake .`
 
-While we strive to make Flashbake compatible with everything that has a Bash shell there can be occasional problems with special projects such as  WSL on Windows. If you do run into a problem with WSL please let us know.
+While we strive to make Flashbake compatible with everything that has a Bash shell there can be occasional problems with special projects such as  WSL on Windows. If you do run into a problem with WSL or any other Unix-y system please let us know.
 
 ## Our issue labels
 
-Flashbake uses several labels to help guide our work in the issues: bug, good first issue, enhancement, and release milestone. All are fairly self-explanatory. Bug is for problematic or unexpected behaviors from Flashbake, and issues labeled with bug are considered high priority. A good first issue is an excellent place for  first-time contributors to start work on Flashbake. Enhancement is extending the usefulness of Flashbake  in some way by adding a new feature or extending the functionality of existing features. Finally, a release milestone is an issue that needs to get done before we can release the next, great version of Flashbake. 
+Flashbake uses several issue labels to help guide our work: **bug**, **good first issue**, **enhancement**, and **release milestone**. All of them are fairly self-explanatory. 
+
+**Bug** is for problematic or unexpected behaviors from Flashbake, and issues labeled with **bug** are considered high priority. 
+
+The **good first issue** label is an excellent way to identify issues aimed at first-time contributors. 
+
+**Enhancement** identifies ways to extend the usefulness of Flashbake by adding a new feature or adding to the functionality of existing features. 
+
+Finally, a **release milestone** is an issue that needs to get done before we can release the next, great version of Flashbake. 
+
+If you've read this far, what are you waiting for? Roll up your sleeves [jump into the issues](https://github.com/cmdln/flashbake/issues), and join our community!
 
