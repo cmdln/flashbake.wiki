@@ -15,7 +15,7 @@ Here is a basic workflow we recommend while working on Flashbake:
 1. First, clone the repository with `git clone git@github.com:cmdln/flashbake.git`
 2. Next, [install Flashbake following the  instructions in the Wiki](https://github.com/cmdln/flashbake/wiki/Installation).
 3. Create a test Flashbake folder on your system with a `.flashbake` configuration file and a hot file for Flashbake to use for commits. [See the Wiki](https://github.com/cmdln/flashbake/wiki/Configuration) for details on configuration.
-4. Navigate to your test folder and run flashbake in three different ways: `flashbake -d -v .` then `flashbake -c .` and finally a full Flashbake run with `flashbake .` For details on what these flags do see the [Running page on the Wiki](https://github.com/cmdln/flashbake/wiki/Running).
+4. Navigate to your test folder and run flashbake in three different ways to verify that it's working: `flashbake -d -v .` then `flashbake -c .` and finally a full Flashbake run with `flashbake .` For details on what these flags do see the [Running page on the Wiki](https://github.com/cmdln/flashbake/wiki/Running).
 5. Next, create a new branch that describes whatever your task is such as `git checkout -b fix_feed_plugin`
 6. Make one small change at a time (or at the most one file at a time), and test that it works by reinstalling Flashbake from your new branch so that the new installation has the small number of new changes.
 7. If your changes don't raise any errors, commit them to your branch, and go to step 9. If you had errors go to step 8.
