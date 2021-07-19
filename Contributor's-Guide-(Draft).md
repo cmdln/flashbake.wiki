@@ -64,5 +64,5 @@ The **good first issue** label is an excellent way to identify issues aimed at f
 
 Finally, a **release milestone** is an issue that needs to get done before we can release the next, great version of Flashbake. 
 
-If you've read this far, what are you waiting for? Roll up your sleeves [jump into the issues](https://github.com/cmdln/flashbake/issues), and join our community!
+If you've read this far, what are you waiting for? Roll up your sleeves, [jump into the issues](https://github.com/cmdln/flashbake/issues), and join our community!
 
