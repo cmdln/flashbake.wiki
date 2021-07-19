@@ -50,7 +50,7 @@ Also be sure that you have `python3-setuptools` installed, as well as the  depen
 
 Next be sure you're running Flashbake correctly by pointing to the directory/folder you want to run it in. This goes for manual runs, as well as cron jobs. A properly formatted Flashbake command should look like `flashbake ~/Documents/flashbake_test/` or if you're already in the test directory then `flashbake .`
 
-While we strive to make Flashbake compatible with everything that has a Bash shell there can be occasional problems with special projects such as  WSL on Windows. If you do run into a problem with WSL or any other Unix-y system please let us know.
+While we strive to make Flashbake compatible with everything that has a *nix shell there can be occasional problems with special projects such as  WSL on Windows. If you do run into a problem with WSL or any other Unix-y system please let us know.
 
 ## Our issue labels
 
