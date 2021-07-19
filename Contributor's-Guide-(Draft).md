@@ -1,28 +1,30 @@
 -----------------------------------------DRAFT DOCUMENT------------------------------------
 
-Flashbake welcomes experienced and novice developers to help out with the project. New contributors should start by checking out the [open Issues](https://github.com/cmdln/flashbake/issues) to find something appropriate for their skill level. 
+The Flashbake project welcomes contributors of varying skill sets to help out. We need coders, writers, power  users, and anyone else who sees an opportunity to pitch in. Beyond code there is always work to be done on developing our documentation, and we're also looking for power users who can help us test new releases.
 
-Before starting to work on an issue please get in touch with the maintainers to have the issue assigned to you. The easiest way to get in touch is to comment on the issue you're interested in. Similarly, if you have an idea for a new feature that is not a plugin then please discuss your idea with the maintainers by opening an issue.  
+New contributors should start by checking out our [open Issues](https://github.com/cmdln/flashbake/issues). If there's nothing in there that you feel is a good fit then contact us and tell us a little bit about yourself, and how you'd like to help. 
 
-As for plugins, Flashbake's plugin system  is open, and we encourage people to create plugins for Flashbake. If you'd like your plugin to be added to be packaged with Flashbake please discuss your plugin with the maintainers by opening an issue.
+Before starting to work on an issue please get in touch with the maintainers to have the issue assigned to you. The easiest way to start is just to comment on the issue you're interested in. Similarly, if you have an idea for a new feature that is not a plugin then please discuss your idea with the maintainers by opening an issue. 
+
+If you're interesting in creating a plugin then please create one in your own repository, and share it with others. If you'd like your plugin to be packaged with Flashbake then please discuss your plugin with the maintainers by opening an issue. 
 
 ## How to run and test
 
-The key with working on Flashbake, and any software really, is to change small bits of code at a time, verify that your changes work, commit your changes once you know they work, and then continue. Whether these small changes should be a single line or changes to one file are really up to you and the complexity of your task. Nevertheless, smaller changes are always better. 
+The key to working on Flashbake, and any software really, is to change small bits of code at a time, verify that your changes work, commit your changes, and then continue. Whether these small changes should be a single line or an entire file really depends on the complexity of your task. In general, smaller changes are always better. 
 
 Here is a basic workflow we recommend while working on Flashbake:
 
 1. First, clone the repository with `git clone git@github.com:cmdln/flashbake.git`
 2. Next, [install Flashbake following the  instructions in the wiki](https://github.com/cmdln/flashbake/wiki/Installation).
 3. Create a test Flashbake folder on your system with a `.flashbake` configuration file and a hot file for Flashbake to use for commits. [See the wiki](https://github.com/cmdln/flashbake/wiki/Configuration) for details on configuration.
-4. Navigate to your test folder and run flashbake in three ways: `flashbake -d -v .` then `flashbake -c .` and finally a full Flashbake run with `flashbake .` For details on what the flags do see the [Running page on the wiki](https://github.com/cmdln/flashbake/wiki/Running).
-5. Next, create a new branch that describes whatever your task is such as `git checkout -b fix_indentation`
+4. Navigate to your test folder and run flashbake in three different ways: `flashbake -d -v .` then `flashbake -c .` and finally a full Flashbake run with `flashbake .` For details on what these flags do see the [Running page on the wiki](https://github.com/cmdln/flashbake/wiki/Running).
+5. Next, create a new branch that describes whatever your task is such as `git checkout -b fix_feed_plugin`
 6. Make one small change at a time (or at the most one file at a time), and test that it works by reinstalling Flashbake from your new branch so that the new installation has the small number of changes.
 7. If your change doesn't raise any errors, commit the change to your branch, and go to step 9. If you had errors go to step 8.
-8. If your change raises an error, then read the last line of the error message. If you don't understand why you're getting this error, then copy the error and search for it via Google. This will inevitably lead to TONS of Stack Overflow answers. Find one that seems to apply to your situation and try to adapt it to fix your issue. Remember that Python failure messages are a cascade (one failure leads to another, leads to another). Almost always you only have to read the last line or last two or three lines to find the error. Once you've fixed the error, commit to your branch and move to step 9.
-9. If your change doesn't raise an error, then follow the process from step 6 again, and make another change (or at the most change one file at a time). Then reinstall Flashbake again with your new changes, run Flashbake, if those next set of changes work, then commit, and keep going.
+8. **If your change raises an error**, then read the last line of the error message. Python failure messages show a cascade (one failure leads to another, leads to another). In almost every case you only have to read the last line or last two or three lines to find the error. If you don't understand why you're getting this error, then copy the error message and search for it via Google. This will inevitably lead to TONS of Stack Overflow answers. Find one that seems to apply to your situation and try to adapt it to fix your issue. Once you've fixed the error, commit to your branch, and move to step 9. 
+9. If your change doesn't raise an error, then follow the process from step 6 again, and make another change (or at the most change one file at a time). Then reinstall Flashbake again with your new changes, run Flashbake, if that next set of changes work, then commit, and keep going.
 
-This process will ultimately save you time, and it's how we advise all developers on this project to work even with something as seemingly simple as changing a few print statements.
+This process will ultimately save you time, and it's how we advise all developers to work on this project even with something as seemingly simple as changing a few print statements.
 
 To sum up: Do small changes, test them, and once they work commit the changes to your branch, and then repeat that process until your task is complete.
 
@@ -36,4 +38,23 @@ After a pull request is submitted, one of the maintainers will test your code ag
 
 Once everything is sorted out and your pull request has been approved it will be merged into master. This may take a few days after approval so please be patient.  
 
+## Coding conventions and style
+
+The best way to understand Flashbake's coding style  is to look at existing code. If you're writing a new plugin then consult other plugins to see the style they use, as well as to learn the mandatory calls and functions that every plugin has to use.
+
+In general, follow the Python Software Foundation's [PEP 8](https://www.python.org/dev/peps/pep-0008/) and [PEP 257](https://www.python.org/dev/peps/pep-0257/) guidelines. While we often fall short our goal is to be line with the dictum that "[code is read much more often than it is written](https://www.python.org/dev/peps/pep-0008/#a-foolish-consistency-is-the-hobgoblin-of-little-minds)" so make your code readable with descriptive class and function names, and a good amount of comments to guide future developers (including you). 
+
+## Common Issues
+
+Sometimes you can hit a wall before you even get started if Flashbake refuses to work correctly. First, Flashbake is built to work with Python 3 and current builds are not compatible with Python 2 so be sure you're installing Flashbake with the latest and greatest versions of Python.
+
+Also be sure that you have `python3-setuptools` installed, as well as the  dependencies listed in the `setup.py` file. These days setuptools should just come preinstalled with Python 3 (but not always), and Flashbake should install the dependencies automatically. Nevertheless, occasional hiccups are not impossible. 
+
+Next be sure you're running Flashbake correctly by pointing to the directory/folder you want to run it in. This goes for manual runs, as well as cron jobs. A properly formatted Flashbake command should look like `flashbake ~/Documents/flashbake_test/` or if you're already in the test directory then `flashbake .`
+
+While we strive to make Flashbake compatible with everything that has a Bash shell there can be occasional problems with WSL on Windows. If you do run into a problem with WSL please let us know.
+
+## Our issue labels
+
+Flashbake uses three general labels: good first issue, release milestone, and enhancement.
 
