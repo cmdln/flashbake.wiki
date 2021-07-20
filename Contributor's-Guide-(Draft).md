@@ -12,7 +12,7 @@ The key to working on Flashbake, and any software really, is to change small bit
 
 Here is a basic workflow we recommend while working on Flashbake:
 
-1. First, clone the repository with `git clone git@github.com:cmdln/flashbake.git`
+1. First, fork the repository on GitHub and then run `git clone [your fork's addresss]` to get a local copy.
 2. Next, [install Flashbake following the  instructions in the Wiki](https://github.com/cmdln/flashbake/wiki/Installation).
 3. Create a test Flashbake folder on your system with a `.flashbake` configuration file and a hot file for Flashbake to use for commits. [See the Wiki](https://github.com/cmdln/flashbake/wiki/Configuration) for details on configuration.
 4. Navigate to your test folder and run flashbake in three different ways to verify that it's working: `flashbake -d -v .` then `flashbake -c .` and finally a full Flashbake run with `flashbake .` For details on what these flags do see the [Running page on the Wiki](https://github.com/cmdln/flashbake/wiki/Running).
