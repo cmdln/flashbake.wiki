@@ -46,7 +46,7 @@ In general, we'd like you to follow the Python Software Foundation's [PEP 8](htt
 
 Sometimes you can hit a wall before you even get started if Flashbake refuses to work correctly. The first thing to check is your version of Python. Flashbake is built to work with Python 3 and current builds are not compatible with Python 2 so be sure you're installing Flashbake with the latest and greatest versions of Python.
 
-Also be sure that you have `python3-setuptools` installed, as well as the  dependencies listed in our `setup.py` file. These days `setuptools` should be packaged with Python 3 by default, and Flashbake should install its dependencies automatically. Nevertheless, occasional hiccups do happen so make sure you have all the prerequisites--including Git. 
+Also be sure that you have `python3-setuptools` installed, as well as the  dependencies listed in our `setup.py` file. These days `setuptools` is often packaged with Python 3 (though not always), and Flashbake should install its dependencies automatically. Nevertheless, occasional hiccups do happen so make sure you have all the prerequisites--including Git. 
 
 Next be sure you're running Flashbake correctly by pointing to the directory/folder you want to run it in. This goes for manual runs, as well as cron jobs. A properly formatted Flashbake command should look like `flashbake ~/Documents/flashbake_test/` or if you're already in the test directory then `flashbake .`
 
