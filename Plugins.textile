@@ -4,6 +4,7 @@ As of version 0.22, the names of the stock plugins changed.  This reflects the s
 There are many stock plugins. This list reflects available plugins for version 0.30 and up.
 
 * flashbake.plugins.timezone:TimeZone
+* flashbake.plugins.mail:Email
 * flashbake.plugins.weather:Weather
 * flashbake.plugins.timestamp:Timestamp
 * flashbake.plugins.uptime:UpTime
@@ -54,6 +55,20 @@ As of 0.22, the search for a TZ setting has been changed.
 # If that fails, it will look for a symbolic link, "/etc/localtime", and parse the name of the file to which it points.  This is common on Macs.
 
 If all of these fail, then it will write a line to that effect in the commit message.
+
+h2. flashbake.plugins.mail:Email
+
+This is the mail.py plugin that will send you an email in the event of a problem such as a missing file. To use this plugin you need to have a terminal email client configured. The plugin takes a few basic settings:
+
+<tt>email_notice_to:</tt> 
+This option is the only one that is required. If you don't configure an `email_notice_from` option then the plugin will use the same email that is set here to send messages. 
+
+Other options include:
+<tt>email_notice_from:</tt> 
+
+<tt>smtp_host:</code></tt> (the default is localhost)
+
+<tt>smtp_port:</tt> (the default is 25)
 
 h2. flashbake.plugins.weather:Weather
 
