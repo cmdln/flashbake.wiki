@@ -237,6 +237,7 @@ There are no configuration options for this plugin; however, for the plugin to w
 If iTunes is open and playing a track, the plugin will add a line with that info to the commit message.  Otherwise, it will indicate that iTunes is not open.
 
 h2. flashbake.plugins.music:Music (as of 0.30)
+
 There are no configuration options for this plugin; however, for the plugin to work you must copy the @current_track.scpt@ and place it in the root of your Documents folder. This was the easiest way to handle macOS file permissions and ensure the plugin works. 
 
 If Music is open and playing a track, the plugin will add a line with that info to the commit message.  Otherwise, it will indicate that Music is not open.
