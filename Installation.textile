@@ -1,6 +1,6 @@
 h2. TL;DR
 
-Make sure Git, Python 3 and pip for Python 3 are installed on your system. Then install flashbake with 
+Make sure Git, Python 3 and pip for Python 3 are installed on your system. Then install flashbake with: 
 
 <pre>
 pip3 install flashbake
