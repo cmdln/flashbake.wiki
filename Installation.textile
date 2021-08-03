@@ -1,8 +1,16 @@
-h2. Install git
+h2. TL;DR
 
-h3. Linux
+Make sure Git, Python 3 and pip for Python 3 are installed on your system. Then install flashbake with 
 
-Use either
+<pre>
+pip3 install flashbake
+</pre>
+
+h2. Linux (including WSL on Windows 10 and Crostini on Chromebooks)
+
+h3. Install Git
+
+Git is often included on Linux systems by default, but if it's not installed use either:
 
 <pre>
 sudo apt-get install git
@@ -14,9 +22,80 @@ or
 sudo yum install git
 </pre>
 
-h3. macOS
 
-I highly recommend "MacPorts":http://macports.org.  Download the binary installer appropriate for the version of Mac OS X you are running and following their "installation instructions":http://www.macports.org/install.php.  Usually that consists of saving a .dmg file, opening it, and opening up the .pkg file which kicks of the standard installer tool.
+h3. PyPI
+
+After Git is installed, get Flashbake via the Python Package Index (PyPi) as this is the easiest way to install the program.
+
+First install pip3 with either:
+
+<pre>
+sudo apt install python3-pip
+</pre>
+
+or
+
+<pre>
+sudo yum install python3-pip
+</pre>
+
+Then install Flashbake with:
+
+<pre>
+pip3 install flashbake
+</pre>
+
+If Python 3 is not installed on your system then run either:
+
+<pre>
+sudo apt install python3
+</pre>
+
+or 
+
+<pre>
+sudo yum install python3
+</pre>
+
+Then install pip3 and flashbake as described above.
+
+h2. macOS
+
+h3. Git and Python 3
+
+If you'd like to install Flashbake similarly to Linux users you'll first need to install Git and Python 3 if you don't already have them. You can do this by installing Homebrew, a package manager that behaves similarly to tools like Apt and Yum on Linux. To install Homebrew "follow the instructions on the project's homepage":https://brew.sh/.
+
+Once Homebrew is ready installing Git is as simple as @brew install git@.
+
+Installing Python 3 is a little more involved. First install with 
+
+<pre>
+brew install python3
+</pre>
+
+Next you have to install pip, which is like a package manager for Python itself. Do this with
+ 
+<pre>
+brew postinstall python3
+</pre>
+
+Then link the newly installed version of Python 3 with the @python3@ command. Let's say you just installed Python 3.9, then the commands would be
+
+<pre>
+brew link python@3.9
+</pre>
+
+h3. PyPI
+
+Now you can just run pip as Linux users do with:
+
+<pre>
+pip3 install flashbake
+</pre>
+
+h2. macOS
+
+Another alternative for Mac users is "MacPorts":http://macports.org (currently available only for the Python 2 version of Flashbake).  Download the binary installer appropriate for the version of Mac OS X you are running and following their "installation instructions":http://www.macports.org/install.php.  Usually that consists of saving a .dmg file, opening it, and opening up the .pkg file which kicks of the standard installer tool.
 
 As of 5/9/2009, flashbake is available as a "package":http://trac.macports.org/browser/trunk/dports/devel/flashbake/Portfile within MacPorts maintained by "ram":http://trac.macports.org/wiki/ram.
 
@@ -66,78 +145,44 @@ your-mac:~ you$ sudo port install py26-setuptools
 
 At this point, try to install flashbake again, it should complete.
 
-h4. Manual install on macOS
+h2. Manual install on Linux
 
-If you'd like to install Flashbake manually, then you'll first need to install Git and Python 3 if you don't already have them. You can do this by installing Homebrew, a package manager that behaves similarly to tools like Apt and Yum on Linux. To install Homebrew "follow the instructions on the project's homepage":https://brew.sh/.
+If you want to install manually on Linux, Flashbake requires the setuptools module so that the normal installation will automatically take care of the modules on which Flashbake relies.  The setuptools module itself still needs to be installed, as below, manually before installing flashbake itself. 
 
-Once Homebrew is ready installing Git is as simple as @brew install git@.
-
-Installing Python 3 is a little more involved. First install with 
-<pre>
-brew install python3
-</pre>
-
-Next you have to install pip, which is like a package manager for Python itself. Do this with 
-<pre>
-brew postinstall python3
-</pre>
-Then link the newly installed version of Python 3 with the @python3@ command. Let's say you just installed Python 3.9, then the commands would be 
-<pre>
-brew link python@3.9
-</pre>
-
-h2. Dependencies
-
-As of version 0.22.2, flashbake uses the setuptools in its setup.py script so the normal installation should automatically take care of the modules on which flashbake now relies.  The setuptools module itself still needs to be installed, as below, manually before installing flashbake itself.
-
-h3. Linux (including WSL on Windows 10 and Crostini on Chromebooks)
-
-On apt-get or yum systems, you can install Python's setuptools module which comes with the package "python-setuptools".
-
-<pre>
-sudo apt-get install python-setuptools
-</pre>
-or
-<pre>
-sudo yum install python-setuptools
-</pre>
-
-If you are using the Python 3-compatible version of flashbake (coming soon) then you need to install a different version of setuptools:
+Depending on your system the command is either:
 
 <pre>
 sudo apt-get install python3-setuptools
 </pre>
+
 or
+
 <pre>
 sudo yum install python3-setuptools
 </pre>
 
-
-h3. macOS
-
-Homebrew installs setuptools as part of its Python 3 install, but you can upgrade with the following command: 
-<pre>
-sudo python3 -m pip install --upgrade setuptools`
-</pre>
-
-At this writing, newer Macs may have a problem installing some of Flashbake's dependencies automatically. The easier solution is just to install them before trying to install Flashbake. You can install the two problematic dependencies like so:
-<pre>
-sudo python3 -m pip install enum34
-sudo python3 -m pip install feedparser
-</pre>
-
-h2. Install
-
-The scripts themselves make use of Python's nice installation capabilities.  To install download the tarball from the Download page, explode it, and run 
+If you are using a legacy version of flashbake compatible with Python 2 then you need to install a different version of setuptools:
 
 <pre>
-sudo python setup.py install
+sudo apt install python-setuptools
 </pre>
 
-or for Python 3-compatible versions of flashbake:
+or
+
+<pre>
+sudo yum install python-setuptools
+</pre>
+
+Next, download the tarball from the "Releases page":https://github.com/cmdln/flashbake/releases/, explode it, and run 
 
 <pre>
 sudo python3 setup.py install
+</pre>
+
+or for Python 2-compatible versions of flashbake:
+
+<pre>
+sudo python setup.py install
 </pre>
 
 in that exploded directory.
