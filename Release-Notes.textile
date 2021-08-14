@@ -1,4 +1,4 @@
-h2. 0.30.0 Flashbake ported to Python 3 (August 1, 2021)
+h2. v0.30.0 Flashbake ported to Python 3 (August 1, 2021)
 
 h3. New: Python 3
 
