@@ -32,6 +32,21 @@ The second solution is to add a PATH= line in your crontab file with at least th
 PATH=/usr/local/bin/
 </pre>
 
+If neither of those solutions work then try putting the flashbake command in a Bash script, and then have cron execute the Bash script.  The simplest way to do this is to first run <code>which flashbake</code> to find where flashbake is installed. If, for example, flashbake is installed in <code>/home/username/.local/bin/flashbake</code> then the bash script would look like this:
+
+<pre>
+#!/bin/sh
+/home/username/.local/bin/flashbake /home/username/Documents/my_novel
+</pre>
+
+Save that in your home directory as <code>flashbake.sh</code> or whatever file name you prefer. Then use <code>chmod +x flashbake.sh</code> to make it executable.
+
+Finally, your crontab should look like this to run flashbake every 15 minutes:
+
+<pre>
+*/15 * * * * /home/username/flashbake.sh
+</pre> 
+
 flashbake may also have problems finding git.  As of version 0.24, it will report clearly if it cannot find git.  In that same version, there is also a new option, git_path:, which can be used to tell flashbake exactly where git can be located, if needed.
 
 If cron fails, it will send an email to the root account on your local system by default.  This is not always terribly useful.  You can add an alternate address for it to email.  You must have a local mail transfer agent installed, like postfix or exim, for cron to be able to reach a remote address.  If you have such an MTA installed, you can add a line like:
