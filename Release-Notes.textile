@@ -1,3 +1,29 @@
+h2. 0.30.0 Flashbake ported to Python 3 (August 1, 2021)
+
+h3. New: Python 3
+
+* Flashbake is now built for Python 3. 
+* The Python 3 port doesn't require substantial changes to configuration files, with the exception of removing any dropped features and adding new features.
+* Python 2 is no longer compatible with Flashbake; however, older versions remain in the archive for those who need them.
+
+h3. New (Linux): Support for Rhythmbox 
+
+* The Music plugin now supports Rhythmbox. The plugin doesn't require any configuration. 
+* It currently adds to the commit message every song played in the last 10 minutes. This can be changed by editing `(minutes=10)` on line 77 of the Music plugin script. 
+* This plugin is restricted by what Rhythmbox changes in its XML-based database.  The most recently played song may not appear in the commit message.
+
+h3. New (Mac): Support for Music
+
+* The Music plugin now supports the Music app that replaces iTunes in newer versions of macOS. [Please see the Wiki](https://github.com/cmdln/flashbake/wiki/Plugins) for installation instructions. Most importantly, the Apple Script now has to be copied over to the root of the Documents folder.
+* Older versions of macOS now have a separate iTunes plugin with a supporting Apple Script. [Please see the Wiki](https://github.com/cmdln/flashbake/wiki/Plugins) for installation instructions. As with the Music for macOS feature, the iTunes Apple Script must be in the root of the Documents folder.
+
+h3. Deprecated features
+
+* **Growl:** No longer supported by Flashbake as the project has been deprecated
+* **Identica:** The social network as we knew it is no longer active
+* **Banshee:** This music player isn't being actively developed. If you still need Banshee support please open an issue in the Flashbake repo on GitHub.
+* **Scrivener:** There wasn't time to add the Scrivener plugin to Flashbake for the initial Python 3 release. There are plans for it to return in the future.
+
 h2. 0.27 - internal cleanup, new LastFM plugin
 
 Merged pull request from jpenney to improve Scrivener plugin. Merged pull request from omaciel to contribute a simple plugin for LastFM. Changed directory layout to make packaging a bit easier. Added metadata for package submission to pypi.
