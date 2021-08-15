@@ -14,6 +14,8 @@ Cron will then run flashbake every fifteen minutes and commit any changes to hot
 
 You can also completely disable the quiet period behavior by using the value 0 or, as of version 0.19, completely omitting the quiet period argument. Disabling the quiet period means that when cron runs flashbake, all outstanding changes to hot files in a project will be committed.
 
+h2. Troubleshooting Cron
+
 If you are having trouble with running Flashbake from cron it is likely a PATH issue. There are two solutions to this. First, you can try typing the following command to find where Flashbake is installed:
 
 <pre>
