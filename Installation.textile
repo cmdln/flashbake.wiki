@@ -6,6 +6,8 @@ Make sure Git, Python 3 and pip for Python 3 are installed on your system. Then 
 pip3 install flashbake
 </pre>
 
+If you have problems running flashbake under cron after installation check out "Troubleshooting Cron" section on the "Running page":https://github.com/cmdln/flashbake/wiki/Running. 
+
 h2. Linux (including WSL on Windows 10 and Crostini on Chromebooks)
 
 h3. Install Git
