@@ -14,4 +14,4 @@ The docs are broken out into the following pages:
 * [[Configuration]] - How to configure a project directory
 * [[Running]] - Ways to run flashbake
 * [[Plugins]] - Details on the stock plugins and their configuration options
-* [[Release Notes]] - What has changed with each version and why (also on "my blog":http://thecommandline.net/tag/flashbake/)
+* [[Release Notes]] - What has changed with each version and why
